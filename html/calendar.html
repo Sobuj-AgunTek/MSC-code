@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>একাডেমিক ক্যালেন্ডার ২০২৬ | Mirpur Science College</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-red': '#A00000',
+                        'brand-blue': '#0047AB',
+                        'nav-bg': '#1a237e',
+                        'nav-hover': '#ffd700',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        bengali: ['"Noto Sans Bengali"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-[#f8fafc] text-slate-800 antialiased selection:bg-brand-red selection:text-white">
+
+    <!------------------------------- header design start ---------------------------------->
+<header class="top-header-updated">
+    <div class="header-main-row">
+        <div class="header-meta text-left">
+            <span><strong>EIIN:</strong> 138960</span>
+            <span><strong>College Code:</strong> 1254</span>
+        </div>
+        <div class="header-logo-center">
+            <a href="../index.html">
+                <img src="../images/logo.png" alt="Mirpur Science College Logo" class="main-logo-img">
+            </a>
+        </div>
+        <div class="header-meta text-right">
+            <span><strong>Hotline:</strong> 01810-031727</span>
+            <span><strong>Email:</strong> msciencecollege@gmail.com</span>
+        </div>
+    </div>
+    <div class="header-address-row">
+        <span><strong>Address:</strong> House#16, Road#06, Block#A, Section#10, (Mirpur Banarasi Polli), Mirpur, Dhaka, 1216</span>
+    </div>
+</header>
+    
+    <nav class="main-nav">
+    <div class="nav-container">
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">HOME</a></li>
+            <li class="has-dropdown">
+                <a href="#">ABOUT US <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/about-msc.html">History</a></li>
+                    <li><a href="../html/principal-message.html">Principal's Message</a></li>
+                    <li><a href="../html/committee.html">Managing Committee</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ACADEMICS <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/syllabus.html">Syllabus & Curriculum</a></li>
+                    <li><a href="calendar.html">Academic Calendar</a></li>
+                    <li><a href="../html/class-routine.html">Class Routine</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ADMISSION <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/admission-rules.html">Admission Rules</a></li>
+                    <li><a href="../html/online-application.html">Online Application Form</a></li>
+                    <li><a href="../html/fee-stracture.html">Fees Structure</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">RESULTS<i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/HSC.html">HSC 2022-25</a></li>
+                    <li><a href="../html/admission-results.html">Admission Results</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">FACILITIES <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/library.html">Library</a></li>
+                    <li><a href="../html/labs.html">Science & Computer Labs</a></li>
+                    <li><a href="../html/hostel.html">Hostel/Accommodation</a></li>
+                </ul>
+            </li>
+            <li><a href="../html/gallery.html">GALLERY</a></li>
+            <li><a href="../html/contacts.html">CONTACT US</a></li>
+        </ul>
+    </div>
+</nav>
+    <!------------------------------- header design end ---------------------------------->
+
+    <section class="relative bg-slate-900 h-[250px] flex items-center justify-center text-center shadow-inner overflow-hidden">
+        <div class="absolute inset-0 bg-blue-900/20 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] opacity-50"></div>
+        
+        <div class="relative z-10 text-white font-bengali px-4 mt-8">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-wide drop-shadow-lg">একাডেমিক ক্যালেন্ডার ২০২৬</h1>
+            <div class="text-sm font-poppins flex items-center justify-center gap-2 bg-black/30 px-5 py-2 rounded-full backdrop-blur-md w-max mx-auto border border-white/10">
+                <a href="../index.html" class="text-nav-hover hover:text-white transition-colors"><i class="fa-solid fa-house mr-1"></i> Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-300">Academics</span>
+                <span class="text-gray-400">/</span>
+                <span class="text-white font-medium">Academic Calendar</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-20 font-bengali relative bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="bg-gradient-to-r from-blue-50 to-red-50 border border-gray-200 rounded-2xl p-6 md:p-8 mb-12 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm hover:shadow-md transition-shadow">
+                <div class="flex items-center gap-4">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-brand-blue text-3xl shadow-sm border border-blue-100 shrink-0">
+                        <i class="fa-solid fa-calendar-days"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl md:text-2xl font-bold text-slate-800 mb-1">অফিসিয়াল একাডেমিক ক্যালেন্ডার ২০২৬</h3>
+                        <p class="text-slate-600 text-sm md:text-base">সম্পূর্ণ বছরের ক্যালেন্ডারের একটি প্রিন্ট কপি পিডিএফ আকারে এখান থেকে ডাউনলোড করতে পারেন।</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-4 shrink-0">
+                    <a href="assets/docs/Calendar_2026.pdf" target="_blank" class="px-6 py-3 bg-white text-nav-bg border-2 border-nav-bg rounded-lg font-bold hover:bg-blue-50 transition-colors flex items-center gap-2">
+                        <i class="fa-solid fa-eye"></i> View PDF
+                    </a>
+                    <a href="assets/docs/Calendar_2026.pdf" download class="px-6 py-3 bg-brand-blue text-white rounded-lg font-bold hover:bg-blue-800 shadow-md shadow-blue-900/20 transition-all hover:-translate-y-1 flex items-center gap-2 border-2 border-brand-blue">
+                        <i class="fa-solid fa-download"></i> Download PDF
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold text-[#1a237e] mb-4">বার্ষিক ক্যালেন্ডার - ১৪৩২-১৪৩৩ বঙ্গাব্দ</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-[#1a237e] to-[#A00000] mx-auto mb-4"></div>
+            </div>
+
+            <div id="calendar-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 font-bengali">
+                </div>
+
+            <div class="mt-12 bg-gray-50 border border-gray-200 p-6 rounded-xl text-center shadow-sm max-w-4xl mx-auto">
+                <p class="text-[0.95rem] font-medium text-slate-700">
+                    <i class="fa-solid fa-circle-info text-brand-blue mr-1"></i> 
+                    <strong>বিঃদ্রঃ:</strong> ক্যালেন্ডারে লাল কালির তারিখগুলো সাপ্তাহিক ছুটি (শুক্র ও শনি) নির্দেশ করে। নীল রঙের ছোট সংখ্যাগুলো বাংলা তারিখ নির্দেশ করে। চাঁদ দেখার ওপর ভিত্তি করে আরবি ও সরকারি ছুটির দিন পরিবর্তন হতে পারে।
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // ২০২৬ সালের ডেটা কনফিগারেশন 
+            // startDay: মাসের ১ তারিখ কোন বার? (০=শুক্র, ১=শনি, ২=রবি, ৩=সোম, ৪=মঙ্গল, ৫=বুধ, ৬=বৃহঃ)
+            const monthsData = [
+                { name: 'জানুয়ারি', days: 31, startDay: 6, bMonth: 'পৌষ-মাঘ', bStart: 18, bg: 'bg-[#fef9c3]' }, // Yellowish
+                { name: 'ফেব্রুয়ারি', days: 28, startDay: 2, bMonth: 'মাঘ-ফাল্গুন', bStart: 19, bg: 'bg-[#dcfce7]' }, // Greenish
+                { name: 'মার্চ', days: 31, startDay: 2, bMonth: 'ফাল্গুন-চৈত্র', bStart: 17, bg: 'bg-[#e0e7ff]' }, // Bluish
+                { name: 'এপ্রিল', days: 30, startDay: 5, bMonth: 'চৈত্র-বৈশাখ', bStart: 18, bg: 'bg-[#fce7f3]' }, // Pinkish
+                { name: 'মে', days: 31, startDay: 0, bMonth: 'বৈশাখ-জ্যৈষ্ঠ', bStart: 18, bg: 'bg-[#ffedd5]' }, // Orangeish
+                { name: 'জুন', days: 30, startDay: 3, bMonth: 'জ্যৈষ্ঠ-আষাঢ়', bStart: 18, bg: 'bg-[#fef9c3]' }, 
+                { name: 'জুলাই', days: 31, startDay: 5, bMonth: 'আষাঢ়-শ্রাবণ', bStart: 17, bg: 'bg-[#dcfce7]' },
+                { name: 'আগস্ট', days: 31, startDay: 1, bMonth: 'শ্রাবণ-ভাদ্র', bStart: 17, bg: 'bg-[#e0e7ff]' },
+                { name: 'সেপ্টেম্বর', days: 30, startDay: 4, bMonth: 'ভাদ্র-আশ্বিন', bStart: 17, bg: 'bg-[#fce7f3]' },
+                { name: 'অক্টোবর', days: 31, startDay: 6, bMonth: 'আশ্বিন-কার্তিক', bStart: 16, bg: 'bg-[#ffedd5]' },
+                { name: 'নভেম্বর', days: 30, startDay: 2, bMonth: 'কার্তিক-অগ্রহায়ণ', bStart: 17, bg: 'bg-[#fef9c3]' },
+                { name: 'ডিসেম্বর', days: 31, startDay: 4, bMonth: 'অগ্রহায়ণ-পৌষ', bStart: 16, bg: 'bg-[#dcfce7]' }
+            ];
+
+            // ইংরেজি সংখ্যাকে বাংলায় কনভার্ট করার ফাংশন
+            const convertToBanglaNumber = (num) => {
+                const banglaDigits = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+                return num.toString().split('').map(digit => banglaDigits[digit] || digit).join('');
+            };
+
+            const calendarContainer = document.getElementById('calendar-grid');
+            let calendarHTML = '';
+
+            monthsData.forEach(month => {
+                // ১. মাসের হেডার অংশ
+                let html = `<div class="bg-white border border-gray-400 rounded-sm shadow-sm hover:shadow-md transition-shadow">`;
+                html += `<div class="${month.bg} px-3 py-2 flex justify-between items-center border-b border-gray-400">
+                            <span class="font-bold text-[1.1rem] text-slate-800">${month.name} ২০২৬</span>
+                            <span class="text-sm font-semibold text-blue-800">${month.bMonth}</span>
+                         </div>`;
+                
+                // ২. বারের নাম (শুক্র থেকে বৃহঃ)
+                html += `<div class="grid grid-cols-7 gap-[1px] bg-gray-400 border-b border-gray-400">
+                            <div class="bg-white text-center py-1.5 text-red-600 font-bold text-[0.85rem]">শুক্র</div>
+                            <div class="bg-white text-center py-1.5 text-red-600 font-bold text-[0.85rem]">শনি</div>
+                            <div class="bg-white text-center py-1.5 text-slate-800 font-bold text-[0.85rem]">রবি</div>
+                            <div class="bg-white text-center py-1.5 text-slate-800 font-bold text-[0.85rem]">সোম</div>
+                            <div class="bg-white text-center py-1.5 text-slate-800 font-bold text-[0.85rem]">মঙ্গল</div>
+                            <div class="bg-white text-center py-1.5 text-slate-800 font-bold text-[0.85rem]">বুধ</div>
+                            <div class="bg-white text-center py-1.5 text-slate-800 font-bold text-[0.85rem]">বৃহঃ</div>
+                         </div>`;
+                         
+                // ৩. তারিখের গ্রিড শুরু
+                html += `<div class="grid grid-cols-7 gap-[1px] bg-gray-300">`;
+                
+                // মাসের শুরুর আগের ফাঁকা ঘরগুলো
+                for(let i=0; i<month.startDay; i++) {
+                    html += `<div class="bg-[#f8fafc] h-14"></div>`;
+                }
+                
+                // তারিখ জেনারেট
+                let bDate = month.bStart;
+                for(let i=1; i<=month.days; i++) {
+                    // শুক্র (০) এবং শনি (১) কলামের জন্য লাল রঙ
+                    let isWeekend = ((i + month.startDay - 1) % 7 === 0) || ((i + month.startDay - 1) % 7 === 1); 
+                    let colorClass = isWeekend ? 'text-red-600' : 'text-slate-800';
+                    
+                    html += `<div class="bg-white h-14 flex flex-col justify-center items-center relative group cursor-pointer hover:bg-blue-50 transition-colors">
+                                <span class="${colorClass} font-bold text-lg leading-none">${convertToBanglaNumber(i)}</span>
+                                <span class="text-[#0088cc] text-[11px] font-semibold leading-none mt-1.5">${convertToBanglaNumber(bDate)}</span>
+                             </div>`;
+                    
+                    bDate++;
+                    // বাংলা মাস ৩০ বা ৩১ এ শেষ হয় (এখানে ডেমো হিসেবে ৩০-৩১ লুপ করা হয়েছে)
+                    if(bDate > 31) bDate = 1; 
+                }
+                
+                // মাসের শেষের দিকের ফাঁকা ঘরগুলো
+                let totalCells = month.startDay + month.days;
+                let remaining = (7 - (totalCells % 7)) % 7;
+                for(let i=0; i<remaining; i++) {
+                    html += `<div class="bg-[#f8fafc] h-14"></div>`;
+                }
+                
+                html += `</div></div>`;
+                calendarHTML += html;
+            });
+
+            calendarContainer.innerHTML = calendarHTML;
+        });
+    </script>
+
+<!--------------------------------- footer design start -------------------------------->
+
+<footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-col footer-info">
+            <h3 class="footer-title">Mirpur Science College</h3>
+            <ul class="footer-contact">
+                <li>
+                    <i class="fa-solid fa-location-dot"></i> 
+                    <span>House-16, Road-06, Block-A, Section-10,<br>Mirpur, Dhaka-1216</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope"></i> 
+                    <span>msciencecollege@gmail.com</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i> 
+                    <span>02 58054280-2, 01810 031720-2</span>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-links">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Admission Info</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Academic Result</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Notice Board</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Events & Programs</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-socials">
+            <h3 class="footer-title">Connect With Us</h3>
+            <a href="#" class="playstore-btn">
+                <i class="fa-brands fa-google-play"></i>
+                <div class="playstore-text">
+                    <span>GET IT ON</span>
+                    <strong>Google Play</strong>
+                </div>
+            </a>
+            <div class="social-icons">
+                <a href="#" class="social-icon youtube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon twitter"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Mirpur Science College. All Rights Reserved. | © AgunTek</p>
+    </div>
+</footer>
+
+<!--------------------------------- footer design end -------------------------------->
+
+</body>
+</html>

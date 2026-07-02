@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Login - Mirpur Science College</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ==================== PREMIUM UNIQUE LOGIN STYLES ==================== */
+        :root {
+            --primary-blue: #1a237e;
+            --dark-navy: #0a1628;
+            --premium-gold: #d4a853;
+            --accent-red: #A00000;
+            --card-bg: rgba(255, 255, 255, 0.85);
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Noto Sans Bengali', sans-serif;
+            background: var(--dark-navy);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden; /* ব্যাকগ্রাউন্ড আইকন বাইরে না যাওয়ার জন্য */
+            position: relative;
+            padding: 20px;
+        }
+
+        /* ดাইনামিক অ্যানিমেটেড ব্যাকগ্রাউন্ড শ্যাপস (বড় ব্লাড গোলক) */
+        .bg-circles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            top: 0; left: 0;
+            z-index: 0;
+        }
+
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-red));
+            filter: blur(80px);
+            animation: floatShape 20s infinite alternate ease-in-out;
+            opacity: 0.3;
+        }
+
+        .circle-1 { width: 400px; height: 400px; top: -10%; left: -10%; background: var(--accent-red); }
+        .circle-2 { width: 500px; height: 500px; bottom: -15%; right: -10%; background: var(--primary-blue); animation-delay: -5s; }
+        
+        @keyframes floatShape {
+            0% { transform: translateY(0) scale(1); }
+            100% { transform: translateY(50px) scale(1.1); }
+        }
+
+        /* ==================== ANIMATED SCIENCE ICONS START ==================== */
+        .bg-icons {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0; left: 0;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.05; /* হালকা ভিজিবিলিটি */
+            color: #ffffff;
+            font-size: 2.2rem;
+        }
+
+        .bg-icons i {
+            position: absolute;
+            /* ডিফল্ট অ্যানিমেশন */
+            animation: iconFloat 15s infinite linear;
+        }
+
+        /* আইকন ভেসে বেড়ানোর এবং নড়াচড়ার অ্যানিমেশন (Unique) */
+        @keyframes iconFloat {
+            0% { transform: translate(0, 0) rotate(0deg); opacity: 0.5; }
+            25% { transform: translate(15px, 15px) rotate(5deg); opacity: 1; }
+            50% { transform: translate(0px, 30px) rotate(0deg); opacity: 0.7; }
+            75% { transform: translate(-15px, 15px) rotate(-5deg); opacity: 1; }
+            100% { transform: translate(0, 0) rotate(0deg); opacity: 0.5; }
+        }
+
+        /* রেসপন্সিভ পজিশনিং (১১টি আইকন) */
+        /* ১-৪ (আগেরগুলো) */
+        .icon-1 { top: 15%; left: 10%; animation-duration: 18s; }
+        .icon-2 { top: 70%; left: 15%; animation-duration: 22s; animation-delay: -2s; }
+        .icon-3 { top: 25%; right: 15%; animation-duration: 16s; animation-delay: -4s; }
+        .icon-4 { top: 75%; right: 10%; animation-duration: 20s; animation-delay: -6s; }
+
+        /* ৫-১১ (নতুন যুক্ত করা হয়েছে) */
+        .icon-5 { top: 10%; left: 50%; transform: translateX(-50%); animation-duration: 25s; } /* উপরে মাঝে */
+        .icon-6 { top: 40%; left: 5%; animation-duration: 19s; animation-delay: -1s; }  /* বামে মাঝে */
+        .icon-7 { top: 50%; right: 5%; animation-duration: 21s; animation-delay: -3s; } /* ডানে মাঝে */
+        .icon-8 { bottom: 10%; left: 40%; animation-duration: 23s; animation-delay: -5s; } /* নিচে বামে */
+        .icon-9 { bottom: 15%; right: 40%; animation-duration: 17s; animation-delay: -7s; } /* নিচে ডানে */
+        .icon-10 { top: 5%; right: 35%; animation-duration: 20s; animation-delay: -1.5s; font-size: 1.8rem; }
+        .icon-11 { bottom: 5%; left: 25%; animation-duration: 24s; animation-delay: -2.5s; font-size: 1.8rem; }
+
+        @media (max-width: 768px) {
+            .bg-icons { font-size: 1.8rem; }
+            /* মোবাইলে কিছু আইকন হাইড করা ভালো, তবে আপনার অনুরোধে সব রাখলাম, শুধু ছোট করে দিলাম */
+        }
+        /* ==================== ANIMATED SCIENCE ICONS END ==================== */
+
+        /* হোম পেজে ফেরার প্রিমিয়াম বাটন */
+        .back-home {
+            position: absolute;
+            top: 30px;
+            left: 40px;
+            z-index: 10;
+            color: #ffffff;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .back-home:hover {
+            background: var(--premium-gold);
+            color: var(--dark-navy);
+            box-shadow: 0 5px 15px rgba(212, 168, 83, 0.4);
+            transform: translateX(-5px);
+        }
+
+        /* মূল লগইন কন্টেইনার */
+        .login-container {
+            width: 100%;
+            max-width: 460px;
+            background: var(--card-bg);
+            backdrop-filter: blur(25px);
+            border-radius: 30px;
+            padding: 50px 40px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            z-index: 2;
+            position: relative;
+            animation: containerAppear 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes containerAppear {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .brand-logo {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .brand-logo img {
+            max-width: 190px;
+            height: auto;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+        }
+
+        /* প্রিমিয়াম কন্টেন্ট হেডার */
+        .login-intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .login-intro h2 {
+            font-size: 1.75rem;
+            color: var(--dark-navy);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .login-intro p {
+            color: #556475;
+            font-size: 0.95rem;
+        }
+
+        /* স্টুডেন্ট এবং টিচার পোর্টাল টগল বাটন */
+        .portal-toggle {
+            display: flex;
+            background: rgba(10, 22, 40, 0.06);
+            padding: 6px;
+            border-radius: 14px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .toggle-btn {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            background: transparent;
+            font-family: 'Poppins', 'Noto Sans Bengali', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #556475;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .toggle-btn.active {
+            background: #ffffff;
+            color: var(--primary-blue);
+            box-shadow: 0 6px 15px rgba(10, 22, 40, 0.08);
+        }
+
+        /* ইনপুট ফিল্ড ডিজাইন */
+        .form-group {
+            margin-bottom: 22px;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--dark-navy);
+            margin-bottom: 8px;
+            padding-left: 4px;
+        }
+
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-wrapper i.input-icon {
+            position: absolute;
+            left: 18px;
+            color: #8292a6;
+            font-size: 1.05rem;
+            transition: var(--transition);
+        }
+
+        .input-wrapper input {
+            width: 100%;
+            padding: 15px 20px 15px 50px;
+            border: 2px solid rgba(130, 146, 166, 0.25);
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 14px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+            color: var(--dark-navy);
+            transition: var(--transition);
+        }
+
+        .input-wrapper input:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            background: #ffffff;
+            box-shadow: 0 0 0 4px rgba(26, 35, 126, 0.1);
+        }
+
+        .input-wrapper input:focus + i.input-icon {
+            color: var(--primary-blue);
+        }
+
+        /* পাসওয়ার্ড টগল আইকন (চোখ আইকন) */
+        .password-toggle {
+            position: absolute;
+            right: 18px;
+            color: #8292a6;
+            cursor: pointer;
+            transition: var(--transition);
+            padding: 5px;
+        }
+        .password-toggle:hover { color: var(--primary-blue); }
+
+        /* রিমেম্বার মি এবং ফরগট পাসওয়ার্ড */
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            font-size: 0.9rem;
+        }
+
+        .remember-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #475569;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .remember-box input {
+            accent-color: var(--primary-blue);
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+
+        .forgot-link {
+            color: var(--accent-red);
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .forgot-link:hover {
+            color: var(--primary-blue);
+            text-decoration: underline;
+        }
+
+        /* প্রিমিয়াম সাইন-ইন বাটন */
+        .signin-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-navy) 100%);
+            color: #ffffff;
+            border: none;
+            border-radius: 14px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 8px 20px rgba(10, 22, 40, 0.2);
+        }
+
+        .signin-btn:hover {
+            background: linear-gradient(135deg, var(--accent-red) 0%, #800000 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(160, 0, 0, 0.3);
+        }
+
+        .signin-btn i {
+            transition: transform 0.3s ease;
+        }
+        .signin-btn:hover i {
+            transform: translateX(4px);
+        }
+
+        /* ডাইনামিক ফুটার বা নতুন অ্যাকাউন্ট তৈরির লিংক */
+        .footer-note {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #556475;
+            border-top: 1px dashed rgba(0, 0, 0, 0.1);
+            padding-top: 20px;
+        }
+
+        .footer-note a {
+            color: var(--primary-blue);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .footer-note a:hover {
+            text-decoration: underline;
+        }
+
+        /* ==================== RESPONSIVE DESIGN ==================== */
+        @media (max-width: 768px) {
+            .back-home {
+                position: relative;
+                top: 0; left: 0;
+                margin-bottom: 30px;
+                width: fit-content;
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+            body {
+                flex-direction: column;
+                justify-content: flex-start;
+                padding: 30px 15px;
+                overflow-y: auto; /* মোবাইলে স্ক্রোল করার জন্য */
+            }
+            .login-container {
+                padding: 40px 24px;
+                border-radius: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-circles">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+    
+    <div class="bg-icons">
+        <i class="fa-solid fa-atom icon-1"></i>
+        <i class="fa-solid fa-flask icon-2"></i>
+        <i class="fa-solid fa-microscope icon-3"></i>
+        <i class="fa-solid fa-dna icon-4"></i>
+        
+        <i class="fa-solid fa-book-open icon-5"></i>
+        <i class="fa-solid fa-brain icon-6"></i>
+        <i class="fa-solid fa-calculator icon-7"></i>
+        <i class="fa-solid fa-magnet icon-8"></i>
+        <i class="fa-solid fa-lightbulb icon-9"></i>
+        <i class="fa-solid fa-rocket icon-10"></i>
+        <i class="fa-solid fa-vial icon-11"></i>
+    </div>
+    <a href="../index.html" class="back-home">
+        <i class="fa-solid fa-arrow-left-long"></i> 
+        <span>ফিরে যান</span>
+    </a>
+
+    <div class="login-container">
+        
+        <div class="brand-logo">
+            <img src="../images/logo.png" alt="Mirpur Science College Logo" onerror="this.style.display='none'">
+        </div>
+
+        <div class="login-intro">
+            <h2 id="portalTitle">Student Portal</h2>
+            <p>আপনার অ্যাকাউন্ট দিয়ে লগইন করুন।</p>
+        </div>
+
+        <div class="portal-toggle">
+            <button class="toggle-btn active" id="studentTab">
+                <i class="fa-solid fa-graduation-cap"></i> স্টুডেন্ট
+            </button>
+            <button class="toggle-btn" id="teacherTab">
+                <i class="fa-solid fa-chalkboard-user"></i> শিক্ষক/স্টাফ
+            </button>
+        </div>
+
+        <form action="#" method="POST">
+            
+            <div class="form-group">
+                <label id="idLabel">Student ID / Email</label>
+                <div class="input-wrapper">
+                    <input type="text" placeholder="e.g. MSC-202601" required id="usernameInput">
+                    <i class="fa-regular fa-user input-icon"></i>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>পাসওয়ার্ড (Password)</label>
+                <div class="input-wrapper">
+                    <input type="password" placeholder="••••••••" required id="passwordInput">
+                    <i class="fa-solid fa-key input-icon"></i>
+                    <i class="fa-regular fa-eye password-toggle" id="passToggleBtn"></i>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <label class="remember-box">
+                    <input type="checkbox"> মনে রাখুন
+                </label>
+                <a href="#" class="forgot-link">পাসওয়ার্ড ভুলে গেছেন?</a>
+            </div>
+
+            <button type="submit" class="signin-btn">
+                <span>লগইন করুন</span> 
+                <i class="fa-solid fa-arrow-right-to-bracket"></i>
+            </button>
+
+        </form>
+
+        <div class="footer-note">
+            নতুন অ্যাকাউন্ট খুলতে সমস্যা হচ্ছে? <a href="#">হেল্প ডেস্কে যোগাযোগ করুন</a>
+        </div>
+
+    </div>
+    <script>
+        // ১. পাসওয়ার্ড শো/হাইড লজিক
+        const passwordInput = document.getElementById('passwordInput');
+        const passToggleBtn = document.getElementById('passToggleBtn');
+
+        passToggleBtn.addEventListener('click', () => {
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                passToggleBtn.classList.remove('fa-eye');
+                passToggleBtn.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                passToggleBtn.classList.remove('fa-eye-slash');
+                passToggleBtn.classList.add('fa-eye');
+            }
+        });
+
+        // ২. স্টুডেন্ট ও শিক্ষক পোর্টাল ডাইনামিক টেক্সট পরিবর্তন লজিক
+        const studentTab = document.getElementById('studentTab');
+        const teacherTab = document.getElementById('teacherTab');
+        const portalTitle = document.getElementById('portalTitle');
+        const idLabel = document.getElementById('idLabel');
+        const usernameInput = document.getElementById('usernameInput');
+
+        studentTab.addEventListener('click', () => {
+            studentTab.classList.add('active');
+            teacherTab.classList.remove('active');
+            portalTitle.textContent = "Student Portal";
+            idLabel.textContent = "Student ID / Email";
+            usernameInput.placeholder = "e.g. MSC-202601";
+        });
+
+        teacherTab.addEventListener('click', () => {
+            teacherTab.classList.add('active');
+            studentTab.classList.remove('active');
+            portalTitle.textContent = "Teacher & Staff Portal";
+            idLabel.textContent = "Username / Official Email";
+            usernameInput.placeholder = "username@msc.edu.bd";
+        });
+    </script>
+</body>
+</html>

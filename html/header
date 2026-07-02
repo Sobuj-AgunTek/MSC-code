@@ -1,0 +1,126 @@
+<header class="bg-white shadow-sm relative z-[1001] px-4 py-3 md:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex flex-col gap-1 text-[15px] text-slate-800 text-center md:text-left font-poppins">
+            <span><strong class="text-[#A00000] font-semibold">EIIN:</strong> 138960</span>
+            <span><strong class="text-[#A00000] font-semibold">College Code:</strong> 1254</span>
+        </div>
+        
+        <div class="flex-shrink-0 text-center px-5">
+            <a href="index.html" class="block transition-transform duration-300 hover:scale-105">
+                <img src="images/logo.png" alt="Mirpur Science College Logo" class="max-w-[250px] md:max-w-[320px] h-auto block">
+            </a>
+        </div>
+        
+        <div class="flex flex-col gap-1 text-[15px] text-slate-800 text-center md:text-right font-poppins">
+            <span><strong class="text-[#A00000] font-semibold">Hotline:</strong> 01810-031727</span>
+            <span><strong class="text-[#A00000] font-semibold">Email:</strong> msciencecollege@gmail.com</span>
+        </div>
+    </div>
+    
+    <div class="text-center text-[15px] text-gray-700 w-full max-w-7xl mx-auto mt-3 pt-3 border-t border-dashed border-gray-300 font-poppins">
+        <span><strong class="text-[#A00000]">Address:</strong> House#16, Road#06, Block#A, Section#10, (Mirpur Banarasi Polli), Mirpur, Dhaka, 1216</span>
+    </div>
+</header>
+
+<nav class="sticky top-0 z-[1000] bg-[#1a237e] border-b-[3px] border-[#ffd700] shadow-md font-poppins">
+    <div class="max-w-7xl mx-auto flex justify-center md:justify-center relative">
+        <button class="md:hidden bg-transparent border-none text-white text-2xl p-4 absolute right-4 top-1 cursor-pointer" id="mobileMenuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        
+        <ul class="flex flex-col md:flex-row w-full md:w-auto md:justify-center absolute md:relative top-full left-0 bg-[#1a237e] md:bg-transparent max-h-0 md:max-h-full overflow-hidden md:overflow-visible transition-all duration-500 ease-in-out" id="navLinks">
+            
+            <li class="relative border-b border-white/10 md:border-none group">
+                <a href="index.html" class="block text-white font-medium py-4 px-3 lg:px-4 text-[15px] hover:text-[#ffd700] hover:bg-black/20 transition-all duration-300">HOME</a>
+            </li>
+            
+            <li class="relative border-b border-white/10 md:border-none group has-dropdown">
+                <a href="#" class="dropdown-btn block text-white font-medium py-4 px-3 lg:px-4 text-[15px] hover:text-[#ffd700] hover:bg-black/20 transition-all duration-300 flex justify-between items-center">
+                    ABOUT US <i class="fa-solid fa-angle-down ml-1"></i>
+                </a>
+                <ul class="dropdown-menu absolute top-full left-0 min-w-[220px] bg-[#1a237e] md:bg-white md:border-t-[3px] border-[#ffd700] shadow-lg rounded-b-lg hidden md:block opacity-100 md:opacity-0 invisible md:group-hover:visible md:group-hover:opacity-100 transform md:translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-50">
+                    <li><a href="html/about-msc.html" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">History</a></li>
+                    <li><a href="principal-message.html" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Principal's Message</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Managing Committee</a></li>
+                </ul>
+            </li>
+
+            <li class="relative border-b border-white/10 md:border-none group has-dropdown">
+                <a href="#" class="dropdown-btn block text-white font-medium py-4 px-3 lg:px-4 text-[15px] hover:text-[#ffd700] hover:bg-black/20 transition-all duration-300 flex justify-between items-center">
+                    ACADEMICS <i class="fa-solid fa-angle-down ml-1"></i>
+                </a>
+                <ul class="dropdown-menu absolute top-full left-0 min-w-[220px] bg-[#1a237e] md:bg-white md:border-t-[3px] border-[#ffd700] shadow-lg rounded-b-lg hidden md:block opacity-100 md:opacity-0 invisible md:group-hover:visible md:group-hover:opacity-100 transform md:translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-50">
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Syllabus & Curriculum</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Academic Calendar</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Class Routine</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px] font-bengali">ছুটির তালিকা</a></li>
+                </ul>
+            </li>
+
+            <li class="relative border-b border-white/10 md:border-none group has-dropdown">
+                <a href="#" class="dropdown-btn block text-white font-medium py-4 px-3 lg:px-4 text-[15px] hover:text-[#ffd700] hover:bg-black/20 transition-all duration-300 flex justify-between items-center">
+                    ADMISSION <i class="fa-solid fa-angle-down ml-1"></i>
+                </a>
+                <ul class="dropdown-menu absolute top-full left-0 min-w-[220px] bg-[#1a237e] md:bg-white md:border-t-[3px] border-[#ffd700] shadow-lg rounded-b-lg hidden md:block opacity-100 md:opacity-0 invisible md:group-hover:visible md:group-hover:opacity-100 transform md:translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-50">
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Admission Rules</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Online Application Form</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Fees Structure</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Admission Results</a></li>
+                </ul>
+            </li>
+
+            <li class="relative border-b border-white/10 md:border-none group">
+                <a href="#" class="block text-white font-medium py-4 px-3 lg:px-4 text-[15px] hover:text-[#ffd700] hover:bg-black/20 transition-all duration-300">RESULTS</a>
+            </li>
+
+            <li class="relative border-b border-white/10 md:border-none group has-dropdown">
+                <a href="#" class="dropdown-btn block text-white font-medium py-4 px-3 lg:px-4 text-[15px] hover:text-[#ffd700] hover:bg-black/20 transition-all duration-300 flex justify-between items-center">
+                    FACILITIES <i class="fa-solid fa-angle-down ml-1"></i>
+                </a>
+                <ul class="dropdown-menu absolute top-full left-0 min-w-[220px] bg-[#1a237e] md:bg-white md:border-t-[3px] border-[#ffd700] shadow-lg rounded-b-lg hidden md:block opacity-100 md:opacity-0 invisible md:group-hover:visible md:group-hover:opacity-100 transform md:translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-50">
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Library</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Science & Computer Labs</a></li>
+                    <li><a href="#" class="block text-white md:text-gray-800 py-3 px-5 border-b border-white/10 md:border-gray-100 hover:bg-black/30 md:hover:bg-gray-50 hover:text-[#ffd700] md:hover:text-[#1a237e] transition-all text-[15px]">Hostel/Accommodation</a></li>
+                </ul>
+            </li>
+
+            <li class="relative border-b border-white/10 md:border-none group">
+                <a href="#" class="block text-white font-medium py-4 px-3 lg:px-4 text-[15px] hover:text-[#ffd700] hover:bg-black/20 transition-all duration-300">GALLERY</a>
+            </li>
+
+            <li class="relative border-b border-white/10 md:border-none group">
+                <a href="#" class="block text-white font-medium py-4 px-3 lg:px-4 text-[15px] hover:text-[#ffd700] hover:bg-black/20 transition-all duration-300">CONTACT US</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+    const icon = mobileMenuBtn.querySelector('i');
+
+    mobileMenuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('max-h-0');
+        navLinks.classList.toggle('max-h-[800px]');
+        
+        if (navLinks.classList.contains('max-h-[800px]')) {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-xmark');
+        } else {
+            icon.classList.remove('fa-xmark');
+            icon.classList.add('fa-bars');
+        }
+    });
+
+    const dropdownBtns = document.querySelectorAll('.dropdown-btn');
+    dropdownBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            if (window.innerWidth < 768) {
+                e.preventDefault();
+                const dropdown = btn.nextElementSibling;
+                dropdown.classList.toggle('hidden');
+            }
+        });
+    });
+</script>

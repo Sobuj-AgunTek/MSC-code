@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>অধ্যক্ষের বার্তা | Mirpur Science College</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-red': '#A00000',
+                        'brand-blue': '#0047AB',
+                        'nav-bg': '#1a237e',
+                        'nav-hover': '#ffd700',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        bengali: ['"Noto Sans Bengali"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+
+        // Header এবং Footer লোড করার ফাংশন
+        async function loadComponent(id, file) {
+            try {
+                const response = await fetch(file);
+                if (response.ok) {
+                    const content = await response.text();
+                    document.getElementById(id).innerHTML = content;
+                }
+            } catch (error) {
+                console.error("Error loading file:", file, error);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            loadComponent('header-placeholder', 'header.html');
+            loadComponent('footer-placeholder', 'footer.html');
+        });
+    </script>
+</head>
+<body class="font-poppins bg-[#f8fafc] text-slate-800 antialiased">
+
+   <!------------------------------- header design start ---------------------------------->
+<header class="top-header-updated">
+    <div class="header-main-row">
+        <div class="header-meta text-left">
+            <span><strong>EIIN:</strong> 138960</span>
+            <span><strong>College Code:</strong> 1254</span>
+        </div>
+        <div class="header-logo-center">
+            <a href="../index.html">
+                <img src="../images/logo.png" alt="Mirpur Science College Logo" class="main-logo-img">
+            </a>
+        </div>
+        <div class="header-meta text-right">
+            <span><strong>Hotline:</strong> 01810-031727</span>
+            <span><strong>Email:</strong> msciencecollege@gmail.com</span>
+        </div>
+    </div>
+    <div class="header-address-row">
+        <span><strong>Address:</strong> House#16, Road#06, Block#A, Section#10, (Mirpur Banarasi Polli), Mirpur, Dhaka, 1216</span>
+    </div>
+</header>
+    
+    <nav class="main-nav">
+    <div class="nav-container">
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">HOME</a></li>
+            <li class="has-dropdown">
+                <a href="#">ABOUT US <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/about-msc.html">History</a></li>
+                    <li><a href="../html/principal-message.html">Principal's Message</a></li>
+                    <li><a href="../html/committee.html">Managing Committee</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ACADEMICS <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/syllabus.html">Syllabus & Curriculum</a></li>
+                    <li><a href="../html/calendar.html">Academic Calendar</a></li>
+                    <li><a href="../html/class-routine.html">Class Routine</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ADMISSION <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/admission-rules.html">Admission Rules</a></li>
+                    <li><a href="../html/online-application.html">Online Application Form</a></li>
+                    <li><a href="../html/fee-stracture.html">Fees Structure</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">RESULTS<i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/HSC.html">HSC 2022-25</a></li>
+                    <li><a href="../html/admission-results.html">Admission Results</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">FACILITIES <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/library.html">Library</a></li>
+                    <li><a href="../html/labs.html">Science & Computer Labs</a></li>
+                    <li><a href="../html/hostel.html">Hostel/Accommodation</a></li>
+                </ul>
+            </li>
+            <li><a href="../html/gallery.html">GALLERY</a></li>
+            <li><a href="../html/contacts.html">CONTACT US</a></li>
+        </ul>
+    </div>
+</nav>
+    <!------------------------------- header design end ---------------------------------->
+
+    <section class="relative bg-slate-900 h-[250px] flex items-center justify-center text-center shadow-inner overflow-hidden">
+        <div class="absolute inset-0 bg-blue-900/20 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] opacity-50"></div>
+        
+        <div class="relative z-10 text-white font-bengali px-4 mt-8">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-wide drop-shadow-lg">অধ্যক্ষের বার্তা</h1>
+            <div class="text-sm font-poppins flex items-center justify-center gap-2 bg-black/30 px-5 py-2 rounded-full backdrop-blur-md w-max mx-auto border border-white/10">
+                <a href="index.html" class="text-nav-hover hover:text-white transition-colors"><i class="fa-solid fa-house mr-1"></i> Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-300">About Us</span>
+                <span class="text-gray-400">/</span>
+                <span class="text-white font-medium">Principal's Message</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 font-bengali relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
+                
+                <div class="w-full lg:w-1/3">
+                    <div class="sticky top-28 bg-white p-8 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 text-center relative overflow-hidden group">
+                        <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-[#1a237e] to-[#A00000]"></div>
+                        
+                        <div class="relative w-48 h-48 mx-auto mb-6">
+                            <div class="absolute inset-0 bg-[#A00000] rounded-full rotate-6 group-hover:rotate-12 transition-transform duration-500 opacity-20"></div>
+                            <img src="../images/get_to_known_us/principal-1.jpg" alt="Principal Anwar Hossain Ripon" class="relative w-full h-full object-cover rounded-full border-4 border-white shadow-lg z-10 transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        
+                        <h3 class="text-2xl font-bold text-slate-800 mb-1">মো: আনোয়ার হোসেন রিপন</h3>
+                        <p class="text-[#A00000] font-semibold text-lg mb-2">প্রতিষ্ঠাতা অধ্যক্ষ</p>
+                        <p class="text-slate-500 font-poppins text-sm mb-6">Mirpur Science College</p>
+                        
+                        <div class="w-16 h-[2px] bg-gray-200 mx-auto mb-6"></div>
+                        
+                        <div class="flex justify-center gap-4 mb-6">
+                            <a href="#" class="w-10 h-10 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="mailto:msciencecollege@gmail.com" class="w-10 h-10 rounded-full bg-red-50 text-red-600 flex items-center justify-center hover:bg-red-600 hover:text-white transition-colors"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-2/3 bg-white p-8 md:p-12 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100">
+                    
+                    <div class="mb-8 border-b border-gray-100 pb-6">
+                        <div class="text-[#A00000] text-4xl mb-4 opacity-20"><i class="fa-solid fa-quote-left"></i></div>
+                        <h2 class="text-2xl font-bold text-slate-800 mb-2">সম্মানিত অভিভাবকবৃন্দ, আসসালামু আলাইকুম।</h2>
+                        <p class="text-lg text-slate-600">মিরপুর সাইন্স কলেজ-এর পক্ষ থেকে আপনাদের জানাই আন্তরিক ধন্যবাদ ও অভিনন্দন।</p>
+                    </div>
+
+                    <div class="space-y-6 text-gray-700 text-[1.1rem] leading-loose text-justify">
+                        
+                        <p>আপনাদের অকুন্ঠ আস্থা ও বিশ্বাস আমাদেরকে কৃতজ্ঞতার বন্ধনে আবদ্ধ করেছে। আপনার স্নেহের সন্তানকে মিরপুর সাইন্স কলেজের শিক্ষার্থী হিসেবে পেয়ে আমরা আনন্দিত ও গর্বিত। অনেক আশা, স্বপ্ন নিয়ে আপনার সন্তানকে বিজ্ঞান বিভাগে ভর্তি করেছেন। একাডেমিক শিক্ষায় ঈর্ষণীয় সাফল্যের পাশাপাশি শিক্ষার্থীদেরকে নৈতিকভাবে সুস্থ-সুন্দর মানুষ হিসেবে গড়ে তুলতে আমরা সংকল্পবদ্ধ। এইচএসসি পরীক্ষায় সর্বোচ্চ ফলাফল অর্জনের মাধ্যমে আপনার সন্তান দেশের কাঙ্ক্ষিত মেডিক্যাল কলেজ, প্রকৌশল বিশ্ববিদ্যালয়, পাবলিক বিশ্ববিদ্যালয়সহ স্বনামধন্য শিক্ষা প্রতিষ্ঠানে ভর্তি হয়ে উজ্জ্বল ভবিষ্যতের অধিকারী হবে— আপনাদের এমন প্রত্যাশার সফল বাস্তবায়ন ঘটাতে আমরা কাজ করে যাচ্ছি।</p>
+
+                        <p>আমরা লক্ষ্য করেছি, সন্তানের সুন্দর ভবিষ্যতের জন্য অভিভাবকরা তাদের সাধ্য ও সামর্থ্যের মধ্যে সর্বোচ্চ চেষ্টাটুকু করে থাকেন। তেমনি প্রত্যেক সন্তানেরও ইচ্ছা থাকে, আগ্রহ থাকে এবং তারা চেষ্টাও করে। কিন্তু সঠিক দিকনির্দেশনা না পাওয়ার কারণে তারা কাঙ্ক্ষিত লক্ষ্যে পৌঁছাতে পারে না। দুঃখজনক হলেও সত্য, এসএসসি এবং এইচএসসি পরীক্ষায় <span class="font-semibold text-slate-900">এ+ এবং এ+(গোল্ডেন)</span> পাওয়া সত্ত্বেও অনেক ছাত্র-ছাত্রী স্বনামধন্য ও কাঙ্ক্ষিত বিশ্ববিদ্যালয়ে ভর্তির সুযোগ পায় না। কারণ বেশিরভাগ শিক্ষাপ্রতিষ্ঠানে কেবল বোর্ড পরীক্ষায় ভালো ফলাফলের ওপর বেশি গুরুত্ব দিয়ে পাঠদান করা হয়।</p>
+
+                        <div class="bg-blue-50 border-l-4 border-[#0047AB] p-6 rounded-r-xl my-8">
+                            <p class="text-[#1a237e] font-medium italic m-0">"বর্তমান প্রতিযোগিতার এই যুগে শুধু বোর্ড পরীক্ষায় ভাল ফলাফল অভিভাবক ও ছাত্র-ছাত্রীদের উদ্দেশ্য হওয়া উচিৎ নয়। বরং বোর্ড পরীক্ষায় ভাল ফলাফলের পাশাপাশি বিষয়ভিত্তিক মৌলিক জ্ঞানের ভিত্তিও শক্তিশালী করা আবশ্যক।"</p>
+                        </div>
+
+                        <p>মিরপুর সাইন্স কলেজ সেই লক্ষ্যকে সামনে রেখে এগিয়ে চলার ব্যাপারে আপোষহীন। বোর্ড পরীক্ষার পর স্বল্প সময়ের মধ্যে ভর্তি পরীক্ষার প্রস্তুতি শেষ করাটা অসম্ভব বললে ভুল হবে না। তাই যারা এইচএসসি পরীক্ষার পূর্বেই ভর্তি পরীক্ষার সিলেবাসের বেশিরভাগ প্রস্তুতি সম্পন্ন করে থাকে, কেবল তারাই স্বপ্নের <span class="font-semibold text-[#A00000]">বুয়েট, মেডিকেল ও ঢাকা বিশ্ববিদ্যালয়সহ</span> স্বনামধন্য শ্রেষ্ঠ বিদ্যাপীঠে ভর্তি হতে পারে। আর এই স্বপ্ন পূরণে মিরপুর সাইন্স কলেজ-এ নিয়োজিত রয়েছেন একঝাঁক দক্ষ, মেধাবী ও অভিজ্ঞ শিক্ষক। যাদের নিবিড় পরিচর্যা ও দক্ষ পরিচালনায় একজন সাধারণ শিক্ষার্থী ইনশাআল্লাহ তার চূড়ান্ত লক্ষ্য পূরণে সফল হবে।</p>
+
+                        <p>বৃহত্তর মিরপুরের ঐতিহ্যবাহী শিক্ষা প্রতিষ্ঠান ও সাইন্স কোচিং-এর দক্ষতা, মেধা ও অভিজ্ঞতাকে কাজে লাগিয়ে একুশ শতকের উপযোগী বিশ্ব নাগরিক হিসেবে গড়ে তোলার স্বপ্নকে লালন করে সাইন্স কোচিং-এর সম্মানিত উদ্যোক্তাগণ প্রতিষ্ঠা করেছেন মিরপুর সাইন্স কলেজ। সুষ্ঠু, সুন্দর ও মনোরম পরিবেশে পাঠদানের মাধ্যমে প্রত্যেক শিক্ষার্থীকে দেশ, জাতি ও বিশ্বের কল্যাণে নৈতিক শিক্ষার মাধ্যমে আদর্শ মানুষ হিসেবে এবং দেশের শ্রেষ্ঠ বিদ্যাপীঠে ভর্তির উপযোগী করে গড়ে তোলার লক্ষ্যে ২০২০-২০২১ শিক্ষাবর্ষ থেকে <span class="bg-yellow-100 px-2 py-1 rounded font-semibold text-slate-800">শুধু বিজ্ঞান বিভাগের শিক্ষার্থীদের জন্য</span> মিরপুর সাইন্স কলেজের যাত্রা শুরু।</p>
+
+                        <p>শিক্ষার্থীদের কাঙ্ক্ষিত লক্ষ্যে পৌঁছানোর জন্য তাদের ইচ্ছা-আগ্রহ-প্রচেষ্টার পাশাপাশি পিতা-মাতা, কলেজ প্রশাসন ও শিক্ষকমন্ডলীর আন্তরিকতার বিকল্প নেই। এটি একটি যৌথ উদ্যোগ ও সহযোগিতামূলক কর্মসূচী। তাই শিক্ষার্থী, শিক্ষক, কলেজ প্রশাসন ও অভিভাবকদের মধ্যে যথাযথ সমন্বয় না ঘটলে কাঙ্ক্ষিত সাফল্য অধরাই থেকে যাওয়ার আশঙ্কা থাকে। ইনশাআল্লাহ্ শিক্ষার্থীদেরকে তাদের লক্ষ্যে পৌঁছিয়ে দিতে আমরা দায়িত্ব পালনে সর্বদা সচেষ্ট থাকব।</p>
+
+                        <h3 class="text-xl font-bold text-slate-800 mt-10 mb-4">আমাদের বিশেষত্ব ও প্রতিশ্রুতি</h3>
+                        <p>আমরা বিভিন্ন কলেজের সিলেবাসের কারিকুলাম পর্যালোচনা ও ভর্তি পরীক্ষায় বুয়েট, মেডিকেল, ঢাকা বিশ্ববিদ্যালয়সহ দেশের স্বনামধন্য বিশ্ববিদ্যালয়ের বর্তমান ও সাবেক শিক্ষার্থীদের সঙ্গে আলোচনার মাধ্যমে বোর্ড পরীক্ষায় ও ভর্তি পরীক্ষায় সফলতার জন্য কুইজ পরীক্ষা ও ব্যবহারিক ক্লাসের ওপর তুলনামূলকভাবে বেশি গুরুত্ব দিচ্ছি। <strong class="text-slate-900">একাডেমিক ও অ্যাডমিশনের সমন্বয়ের মাধ্যমে মিরপুর সাইন্স কলেজ-এর শিক্ষকমন্ডলী কলেজের সিলেবাস কলেজেই শেষ করে দিবেন। এজন্য শিক্ষার্থীদেরকে আলাদা কোচিং বা প্রাইভেট পড়তে হবে না।</strong> যদি কোনো শিক্ষার্থীর সমস্যা থাকে আমরা অতিরিক্ত ক্লাসের মাধ্যমে সেটা সমাধান করে দিব।</p>
+
+                        <p>অভিভাবকদের প্রতি আমাদের অনুরোধ, শিক্ষার্থীদের ব্যাপারে কলেজ কর্তৃপক্ষের সঙ্গে আলোচনা করে সিদ্ধান্ত নিবেন। আপনাদের প্রতি সাইন্স কলেজের সর্বোচ্চ আন্তরিকতা ও সহযোগিতা থাকবে।</p>
+
+                        <p class="mt-8">আমি অত্যন্ত আত্মবিশ্বাসের সঙ্গে বলতে পারি, যদি আল্লাহ তায়ালা আপনার সন্তানকে মিরপুর সাইন্স কলেজে পড়ালেখার জন্য কবুল করেন এবং শেষ পর্যন্ত টিকে থাকার তাওফিক দান করেন, ইনশাআল্লাহ প্রত্যেকেই একাডেমিক ও নৈতিক শিক্ষায় সাফল্য অর্জনের মাধ্যমে আদর্শ মানুষ হয়ে গড়ে উঠবে। দেশের শ্রেষ্ঠ বিদ্যাপীঠে ভর্তি হয়ে শিক্ষার্থীরা তাদের স্বপ্ন পূরণ করবে। বাড়াবে অভিভাবকদের সম্মান ও মর্যাদা। সেই কাঙ্ক্ষিত লক্ষ্য বাস্তবায়নে আপনাদের দোয়া ও সহযোগিতা আমাদের একান্ত কাম্য।</p>
+                    </div>
+
+                    <div class="mt-12 pt-8 border-t border-gray-100 flex flex-col items-start">
+                        <p class="text-slate-600 mb-4">ধন্যবাদান্তে,</p>
+                        <h4 class="text-xl font-bold text-[#1a237e] font-bengali">মো: আনোয়ার হোসেন রিপন</h4>
+                        <p class="text-slate-500 font-medium">প্রতিষ্ঠাতা অধ্যক্ষ</p>
+                        <p class="text-slate-500 text-sm">মিরপুর সাইন্স কলেজ</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--------------------------------- footer design start -------------------------------->
+
+<footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-col footer-info">
+            <h3 class="footer-title">Mirpur Science College</h3>
+            <ul class="footer-contact">
+                <li>
+                    <i class="fa-solid fa-location-dot"></i> 
+                    <span>House-16, Road-06, Block-A, Section-10,<br>Mirpur, Dhaka-1216</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope"></i> 
+                    <span>msciencecollege@gmail.com</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i> 
+                    <span>02 58054280-2, 01810 031720-2</span>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-links">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Admission Info</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Academic Result</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Notice Board</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Events & Programs</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-socials">
+            <h3 class="footer-title">Connect With Us</h3>
+            <a href="#" class="playstore-btn">
+                <i class="fa-brands fa-google-play"></i>
+                <div class="playstore-text">
+                    <span>GET IT ON</span>
+                    <strong>Google Play</strong>
+                </div>
+            </a>
+            <div class="social-icons">
+                <a href="#" class="social-icon youtube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon twitter"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Mirpur Science College. All Rights Reserved. | © AgunTek</p>
+    </div>
+</footer>
+
+<!--------------------------------- footer design end -------------------------------->
+
+</body>
+</html>

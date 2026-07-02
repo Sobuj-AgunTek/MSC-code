@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ক্লাস রুটিন | Mirpur Science College</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-red': '#A00000',
+                        'brand-blue': '#0047AB',
+                        'nav-bg': '#1a237e',
+                        'nav-hover': '#ffd700',
+                        'routine-blue': '#d9e2f3',
+                        'routine-orange': '#fce4d6',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        bengali: ['"Noto Sans Bengali"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-[#f8fafc] text-slate-800 antialiased selection:bg-brand-red selection:text-white">
+
+    <!------------------------------- header design start ---------------------------------->
+<header class="top-header-updated">
+    <div class="header-main-row">
+        <div class="header-meta text-left">
+            <span><strong>EIIN:</strong> 138960</span>
+            <span><strong>College Code:</strong> 1254</span>
+        </div>
+        <div class="header-logo-center">
+            <a href="../index.html">
+                <img src="../images/logo.png" alt="Mirpur Science College Logo" class="main-logo-img">
+            </a>
+        </div>
+        <div class="header-meta text-right">
+            <span><strong>Hotline:</strong> 01810-031727</span>
+            <span><strong>Email:</strong> msciencecollege@gmail.com</span>
+        </div>
+    </div>
+    <div class="header-address-row">
+        <span><strong>Address:</strong> House#16, Road#06, Block#A, Section#10, (Mirpur Banarasi Polli), Mirpur, Dhaka, 1216</span>
+    </div>
+</header>
+    
+    <nav class="main-nav">
+    <div class="nav-container">
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">HOME</a></li>
+            <li class="has-dropdown">
+                <a href="#">ABOUT US <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/about-msc.html">History</a></li>
+                    <li><a href="../html/principal-message.html">Principal's Message</a></li>
+                    <li><a href="../html/committee.html">Managing Committee</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ACADEMICS <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/syllabus.html">Syllabus & Curriculum</a></li>
+                    <li><a href="../html/calendar.html">Academic Calendar</a></li>
+                    <li><a href="class-routine.html">Class Routine</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ADMISSION <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/admission-rules.html">Admission Rules</a></li>
+                    <li><a href="../html/online-application.html">Online Application Form</a></li>
+                    <li><a href="../html/fee-stracture.html">Fees Structure</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">RESULTS<i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/HSC.html">HSC 2022-25</a></li>
+                    <li><a href="../html/admission-results.html">Admission Results</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">FACILITIES <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/library.html">Library</a></li>
+                    <li><a href="../html/labs.html">Science & Computer Labs</a></li>
+                    <li><a href="../html/hostel.html">Hostel/Accommodation</a></li>
+                </ul>
+            </li>
+            <li><a href="../html/gallery.html">GALLERY</a></li>
+            <li><a href="../html/contacts.html">CONTACT US</a></li>
+        </ul>
+    </div>
+</nav>
+    <!------------------------------- header design end ---------------------------------->
+
+    <section class="relative bg-slate-900 h-[250px] flex items-center justify-center text-center shadow-inner overflow-hidden">
+        <div class="absolute inset-0 bg-blue-900/20 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] opacity-50"></div>
+        
+        <div class="relative z-10 text-white font-bengali px-4 mt-8">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-wide drop-shadow-lg">ক্লাস রুটিন</h1>
+            <div class="text-sm font-poppins flex items-center justify-center gap-2 bg-black/30 px-5 py-2 rounded-full backdrop-blur-md w-max mx-auto border border-white/10">
+                <a href="../index.html" class="text-nav-hover hover:text-white transition-colors"><i class="fa-solid fa-house mr-1"></i> Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-300">Academics</span>
+                <span class="text-gray-400">/</span>
+                <span class="text-white font-medium">Class Routine</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-20 font-poppins relative bg-white">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="bg-gradient-to-r from-blue-50 to-red-50 border border-gray-200 rounded-2xl p-6 md:p-8 mb-12 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm hover:shadow-md transition-shadow font-bengali">
+                <div class="flex items-center gap-4">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-brand-red text-3xl shadow-sm border border-red-100 shrink-0">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl md:text-2xl font-bold text-slate-800 mb-1">অফিসিয়াল ক্লাস রুটিন (Xenon Batch)</h3>
+                        <p class="text-slate-600 text-sm md:text-base">নিচের টেবিল থেকে রুটিন দেখতে পারেন অথবা সরাসরি PDF কপিটি ডাউনলোড করে নিতে পারেন।</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-4 shrink-0">
+                    <a href="assets/docs/Routine_Xenon.pdf" target="_blank" class="px-6 py-3 bg-white text-nav-bg border-2 border-nav-bg rounded-lg font-bold hover:bg-blue-50 transition-colors flex items-center gap-2">
+                        <i class="fa-solid fa-eye"></i> View PDF
+                    </a>
+                    <a href="assets/docs/Routine_Xenon.pdf" download class="px-6 py-3 bg-brand-red text-white rounded-lg font-bold hover:bg-red-800 shadow-md shadow-red-900/20 transition-all hover:-translate-y-1 flex items-center gap-2 border-2 border-brand-red">
+                        <i class="fa-solid fa-download"></i> Download PDF
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-300 shadow-xl p-6 md:p-10 rounded-xl">
+                
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-6 border-b-2 border-gray-200 pb-6">
+                    <div class="text-3xl font-extrabold text-black uppercase tracking-wider border-b-4 border-black pb-1">
+                        Xenon
+                    </div>
+                    <div class="text-center flex-1">
+                        <h2 class="text-3xl md:text-4xl font-bold text-[#A00000] font-bengali mb-1">মিরপুর সাইন্স কলেজ</h2>
+                        <h3 class="text-xl md:text-2xl font-semibold text-[#0047AB] tracking-widest uppercase mb-3">Mirpur Science College</h3>
+                        <div class="inline-block border-b-2 border-black pb-1">
+                            <h4 class="text-2xl font-bold text-black">HSC 2<sup class="text-lg">nd</sup> Year - Class Routine</h4>
+                        </div>
+                    </div>
+                    <div class="text-2xl font-bold text-black border-2 border-black px-4 py-2">
+                        Room No-503
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto pb-4">
+                    <table class="w-full min-w-[1200px] border-collapse border-2 border-gray-400 text-center text-black">
+                        
+                        <tr>
+                            <td class="border-2 border-gray-400 bg-routine-blue font-bold py-4 w-28 text-lg">Day</td>
+                            <td colspan="8" class="border-2 border-gray-400 bg-routine-blue"></td>
+                        </tr>
+                        <tr>
+                            <td class="border-2 border-gray-400 bg-routine-blue font-bold py-6 text-lg">Sunday</td>
+                            <td class="border-2 border-gray-400 bg-routine-orange p-3 align-middle w-36">
+                                <div class="font-bold text-base">Quiz Test</div>
+                                <div class="text-sm mt-1">(08:00-09:30)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle w-36">
+                                <div class="font-bold text-base">H.Math</div>
+                                <div class="text-sm">(Hasib Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(09:50-10:30)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle w-36">
+                                <div class="font-bold text-base">Chem</div>
+                                <div class="text-sm">(Jahid Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(10:30-11:10)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle w-36">
+                                <div class="font-bold text-base">ICT</div>
+                                <div class="text-sm">(Toufiq Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(11:30-12:10)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle w-36">
+                                <div class="font-bold text-base">Ban</div>
+                                <div class="text-sm">(Nasir Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(12:10-12:50)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle w-36">
+                                <div class="font-bold text-base">Phy</div>
+                                <div class="text-sm">(Taiful Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(12:50-01:30)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-0 align-top w-40">
+                                <div class="bg-black text-white text-sm font-bold py-1 border-b border-gray-400">Lab-(01:40-02:20)</div>
+                                <div class="py-2 border-b border-gray-400 text-sm">Xenon.1- Phy</div>
+                                <div class="py-2 text-sm">Xenon.2- Chem</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-0 align-top w-40">
+                                <div class="bg-black text-white text-sm font-bold py-1 border-b border-gray-400">Lab-(02:20-03:00)</div>
+                                <div class="py-2 border-b border-gray-400 text-sm">Xenon.1- Chem</div>
+                                <div class="py-2 text-sm">Xenon.2- Phy</div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="border-2 border-gray-400 bg-routine-blue font-bold py-6 text-lg">Monday</td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Chem</div>
+                                <div class="text-sm">(Jisan Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(08:00-08:50)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Eng-1<sup>st</sup></div>
+                                <div class="text-sm">(Farhana Ma'am)</div>
+                                <div class="text-xs text-gray-600 mt-1">(08:50-09:40)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Bio</div>
+                                <div class="text-sm">(Tusher Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(09:40-10:30)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-0 align-top">
+                                <div class="bg-black text-white text-sm font-bold py-1 border-b border-gray-400">Lab-(11:00-11:50)</div>
+                                <div class="py-1 border-b border-gray-400 text-sm">Xenon.1- Bio</div>
+                                <div class="py-1 text-sm leading-tight">Xenon.2- ICT<br><span class="text-xs">(Emon Sir)</span></div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Phy</div>
+                                <div class="text-sm">(Taiful Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(11:50-12:40)</div>
+                            </td>
+                            <td colspan="3" class="border-2 border-gray-400 p-0 align-top bg-routine-blue">
+                                <div class="bg-black text-white text-base font-bold py-1.5 border-b border-gray-400">Coaching Class</div>
+                                <div class="py-4 flex flex-col justify-center h-full">
+                                    <div class="font-bold text-[1.1rem]">Physics <span class="font-normal text-base">(Sanowar Sir/Taiful Sir)</span></div>
+                                    <div class="text-sm mt-1">(12:50-02:05)</div>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="border-2 border-gray-400 bg-routine-blue font-bold py-6 text-lg">Tuesday</td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Eng-2<sup>nd</sup></div>
+                                <div class="text-sm">(Milton Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(08:00-08:50)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Bio</div>
+                                <div class="text-sm">(Iftekhar Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(08:50-09:40)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Ban</div>
+                                <div class="text-sm">(Nasir Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(09:40-10:30)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-0 align-top">
+                                <div class="bg-black text-white text-sm font-bold py-1 border-b border-gray-400">Lab-(11:00-11:50)</div>
+                                <div class="py-1 border-b border-gray-400 text-sm leading-tight">Xenon.1- ICT<br><span class="text-xs">(Emon Sir)</span></div>
+                                <div class="py-1 text-sm">Xenon.2- Bio</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">H.Math</div>
+                                <div class="text-sm">(Saikat Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(11:50-12:40)</div>
+                            </td>
+                            <td colspan="3" class="border-2 border-gray-400 p-0 align-top bg-routine-blue">
+                                <div class="bg-black text-white text-base font-bold py-1.5 border-b border-gray-400">Coaching Class</div>
+                                <div class="py-4 flex flex-col justify-center h-full">
+                                    <div class="font-bold text-[1.1rem]">Chemistry <span class="font-normal text-base">(Jisan Sir/Jahid Sir)</span></div>
+                                    <div class="text-sm mt-1">(12:50-02:05)</div>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="border-2 border-gray-400 bg-routine-blue font-bold py-6 text-lg">Wednesday</td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Eng-1<sup>st</sup></div>
+                                <div class="text-sm">(Farhana Ma'am)</div>
+                                <div class="text-xs text-gray-600 mt-1">(08:00-08:50)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Chem</div>
+                                <div class="text-sm">(Jisan Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(08:50-09:40)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Bio</div>
+                                <div class="text-sm">(Iftekhar Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(09:40-10:30)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Phy</div>
+                                <div class="text-sm">(Sanowar Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(11:00-11:50)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">H.Math</div>
+                                <div class="text-sm">(Saikat Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(11:50-12:40)</div>
+                            </td>
+                            <td colspan="3" class="border-2 border-gray-400 p-0 align-top bg-routine-blue">
+                                <div class="bg-black text-white text-base font-bold py-1.5 border-b border-gray-400">Coaching Class</div>
+                                <div class="py-4 flex flex-col justify-center h-full">
+                                    <div class="font-bold text-[1.1rem]">H.Math <span class="font-normal text-base">(Hasib Sir/Saikat Sir)</span></div>
+                                    <div class="text-sm mt-1">(12:50-02:05)</div>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="border-2 border-gray-400 bg-routine-blue font-bold py-6 text-lg">Thursday</td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">H.Math</div>
+                                <div class="text-sm">(Hasib Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(08:00-08:50)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Chem</div>
+                                <div class="text-sm">(Jahid Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(08:50-09:40)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">ICT</div>
+                                <div class="text-sm">(Emon Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(09:40-10:30)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Phy</div>
+                                <div class="text-sm">(Sanowar Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(11:00-11:50)</div>
+                            </td>
+                            <td class="border-2 border-gray-400 p-3 align-middle">
+                                <div class="font-bold text-base">Bio</div>
+                                <div class="text-sm">(Tusher Sir)</div>
+                                <div class="text-xs text-gray-600 mt-1">(11:50-12:40)</div>
+                            </td>
+                            <td colspan="3" class="border-2 border-gray-400 p-0 align-top bg-routine-blue">
+                                <div class="bg-black text-white text-base font-bold py-1.5 border-b border-gray-400">Coaching Class</div>
+                                <div class="py-4 flex flex-col justify-center h-full">
+                                    <div class="font-bold text-[1.1rem]">Biology <span class="font-normal text-base">(Tusher Sir/Iftekhar Sir)</span></div>
+                                    <div class="text-sm mt-1">(12:50-02:05)</div>
+                                </div>
+                            </td>
+                        </tr>
+
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+<!--------------------------------- footer design start -------------------------------->
+
+<footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-col footer-info">
+            <h3 class="footer-title">Mirpur Science College</h3>
+            <ul class="footer-contact">
+                <li>
+                    <i class="fa-solid fa-location-dot"></i> 
+                    <span>House-16, Road-06, Block-A, Section-10,<br>Mirpur, Dhaka-1216</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope"></i> 
+                    <span>msciencecollege@gmail.com</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i> 
+                    <span>02 58054280-2, 01810 031720-2</span>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-links">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Admission Info</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Academic Result</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Notice Board</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Events & Programs</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-socials">
+            <h3 class="footer-title">Connect With Us</h3>
+            <a href="#" class="playstore-btn">
+                <i class="fa-brands fa-google-play"></i>
+                <div class="playstore-text">
+                    <span>GET IT ON</span>
+                    <strong>Google Play</strong>
+                </div>
+            </a>
+            <div class="social-icons">
+                <a href="#" class="social-icon youtube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon twitter"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Mirpur Science College. All Rights Reserved. | © AgunTek</p>
+    </div>
+</footer>
+
+<!--------------------------------- footer design end -------------------------------->
+
+    </body>
+</html>

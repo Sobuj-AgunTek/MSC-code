@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রিমিয়াম ফটো গ্যালারি | Mirpur Science College</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-red': '#A00000',
+                        'brand-blue': '#0047AB',
+                        'nav-bg': '#1a237e',
+                        'nav-hover': '#ffd700',
+                        'sidebar-bg': '#f1f5f9',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        bengali: ['"Noto Sans Bengali"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Sidebar custom scrollbar */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #cbd5e1;
+            border-radius: 10px;
+        }
+        
+        /* Filter Button Active States */
+        .filter-btn {
+            transition: all 0.3s ease;
+        }
+        .filter-btn.active {
+            background-color: #1a237e;
+            color: white;
+            border-color: #1a237e;
+            box-shadow: 0 4px 10px rgba(26, 35, 126, 0.2);
+            font-weight: 700;
+        }
+        
+        /* Gallery Item Animation */
+        .gallery-item {
+            transition: transform 0.3s ease, opacity 0.4s ease;
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hide-item {
+            display: none !important;
+        }
+        
+        /* Lightbox Overlay */
+        .lightbox-overlay {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease;
+        }
+        .lightbox-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-[#f8fafc] text-slate-800 antialiased selection:bg-brand-red selection:text-white">
+
+    <!------------------------------- header design start ---------------------------------->
+<header class="top-header-updated">
+    <div class="header-main-row">
+        <div class="header-meta text-left">
+            <span><strong>EIIN:</strong> 138960</span>
+            <span><strong>College Code:</strong> 1254</span>
+        </div>
+        <div class="header-logo-center">
+            <a href="../index.html">
+                <img src="../images/logo.png" alt="Mirpur Science College Logo" class="main-logo-img">
+            </a>
+        </div>
+        <div class="header-meta text-right">
+            <span><strong>Hotline:</strong> 01810-031727</span>
+            <span><strong>Email:</strong> msciencecollege@gmail.com</span>
+        </div>
+    </div>
+    <div class="header-address-row">
+        <span><strong>Address:</strong> House#16, Road#06, Block#A, Section#10, (Mirpur Banarasi Polli), Mirpur, Dhaka, 1216</span>
+    </div>
+</header>
+    
+    <nav class="main-nav">
+    <div class="nav-container">
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">HOME</a></li>
+            <li class="has-dropdown">
+                <a href="#">ABOUT US <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/about-msc.html">History</a></li>
+                    <li><a href="../html/principal-message.html">Principal's Message</a></li>
+                    <li><a href="../html/committee.html">Managing Committee</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ACADEMICS <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/syllabus.html">Syllabus & Curriculum</a></li>
+                    <li><a href="../html/calendar.html">Academic Calendar</a></li>
+                    <li><a href="../html/class-routine.html">Class Routine</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ADMISSION <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/admission-rules.html">Admission Rules</a></li>
+                    <li><a href="../html/online-application.html">Online Application Form</a></li>
+                    <li><a href="../html/fee-stracture.html">Fees Structure</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">RESULTS<i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/HSC.html">HSC 2022-25</a></li>
+                    <li><a href="../html/admission-results.html">Admission Results</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">FACILITIES <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/library.html">Library</a></li>
+                    <li><a href="../html/labs.html">Science & Computer Labs</a></li>
+                    <li><a href="../html/hostel.html">Hostel/Accommodation</a></li>
+                </ul>
+            </li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="../html/contacts.html">CONTACT US</a></li>
+        </ul>
+    </div>
+</nav>
+    <!------------------------------- header design end ---------------------------------->
+    
+    <section class="relative bg-slate-900 h-[220px] flex items-center justify-center text-center shadow-inner overflow-hidden">
+        <div class="absolute inset-0 bg-blue-900/30 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] opacity-50"></div>
+        
+        <div class="relative z-10 text-white font-bengali px-4 mt-8">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-wide drop-shadow-lg">ফটো গ্যালারি</h1>
+            <div class="text-sm font-poppins flex items-center justify-center gap-2 bg-black/30 px-5 py-2 rounded-full backdrop-blur-md w-max mx-auto border border-white/10">
+                <a href="../index.html" class="text-nav-hover hover:text-white transition-colors"><i class="fa-solid fa-house mr-1"></i> Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-white font-medium">Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 bg-white font-bengali">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col lg:flex-row gap-8 items-start">
+                
+                <aside class="w-full lg:w-1/4 xl:w-1/5 shrink-0 sticky top-4 z-10 bg-white lg:bg-transparent pb-4 lg:pb-0 border-b lg:border-b-0 border-gray-200">
+                    
+                    <div class="mb-8">
+                        <h3 class="text-lg font-bold text-[#A00000] mb-4 flex items-center gap-2 border-b border-gray-200 pb-2">
+                            <i class="fa-regular fa-calendar-days"></i> বছর নির্বাচন করুন
+                        </h3>
+                        <div class="flex lg:flex-col gap-2 overflow-x-auto custom-scrollbar pb-2 lg:pb-0">
+                            <button class="filter-btn year-btn active px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-year="all">সব সাল (All Years)</button>
+                            <button class="filter-btn year-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-year="2026">২০২৬ (Latest)</button>
+                            <button class="filter-btn year-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-year="2025">২০২৫</button>
+                            <button class="filter-btn year-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-year="2024">২০২৪</button>
+                            <button class="filter-btn year-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-year="2023">২০২৩</button>
+                            <button class="filter-btn year-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-year="2022">২০২২</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-lg font-bold text-[#1a237e] mb-4 flex items-center gap-2 border-b border-gray-200 pb-2">
+                            <i class="fa-solid fa-list-check"></i> ইভেন্ট নির্বাচন করুন
+                        </h3>
+                        <div class="flex lg:flex-col gap-2 overflow-x-auto custom-scrollbar pb-2 lg:pb-0 max-h-[500px] lg:overflow-y-auto pr-2">
+                            <button class="filter-btn event-btn active px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="all">সকল ইভেন্ট (All Events)</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="poyhela-boishakh">পহেলা বৈশাখ</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="pitha-utshob">পিঠা উৎসব</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="picnic">বার্ষিক বনভোজন</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="tour">শর্ট ট্যুর</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="basic-test">বেসিক টেস্ট পরীক্ষা</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="quiz">কুইজ পরীক্ষা</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="pre-test">প্রি-টেস্ট পরীক্ষা</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="test">টেস্ট পরীক্ষা</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="semester">সেমিস্টার পরীক্ষা</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="21-feb">একুশে ফেব্রুয়ারি</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="independence">স্বাধীনতা দিবস</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="victory">বিজয় দিবস</button>
+                            <button class="filter-btn event-btn px-4 py-2.5 rounded-lg border border-gray-200 text-slate-700 bg-sidebar-bg hover:bg-gray-200 text-left whitespace-nowrap lg:whitespace-normal" data-event="others">অন্যান্য</button>
+                        </div>
+                    </div>
+                </aside>
+
+                <div class="w-full lg:w-3/4 xl:w-4/5">
+                    
+                    <div class="flex items-center justify-between mb-6 bg-slate-50 p-4 rounded-xl border border-gray-200">
+                        <div class="text-sm font-semibold text-slate-600 flex gap-2 items-center flex-wrap">
+                            <i class="fa-solid fa-filter text-brand-red"></i> 
+                            <span id="activeYearText" class="bg-[#1a237e] text-white px-3 py-1 rounded-full">সব সাল</span>
+                            <span class="text-gray-400">+</span>
+                            <span id="activeEventText" class="bg-[#A00000] text-white px-3 py-1 rounded-full">সকল ইভেন্ট</span>
+                        </div>
+                        <div class="text-sm text-slate-500 font-bold">
+                            মোট ছবি: <span id="imageCount" class="text-blue-700"></span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-5" id="galleryGrid">
+                        
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2026" data-event="pitha-utshob" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="পিঠা উৎসব - ২০২৬" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-[#A00000] text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৬</span>
+                                <h3 class="text-white font-bold text-sm">শীতকালীন পিঠা উৎসব</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2026" data-event="21-feb" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1511629091441-ee46146481b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="একুশে ফেব্রুয়ারি - ২০২৬" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-[#A00000] text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৬</span>
+                                <h3 class="text-white font-bold text-sm">আন্তর্জাতিক মাতৃভাষা দিবস</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2026" data-event="basic-test" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="বেসিক টেস্ট - ২০২৬" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-[#1a237e] text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৬</span>
+                                <h3 class="text-white font-bold text-sm">মাসিক বেসিক টেস্ট পরীক্ষা</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2025" data-event="picnic" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="বার্ষিক বনভোজন - ২০২৫" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-[#A00000] text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৫</span>
+                                <h3 class="text-white font-bold text-sm">শিক্ষক ও শিক্ষার্থীদের বনভোজন</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2025" data-event="victory" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1525926477800-7a3b10316ac6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="বিজয় দিবস উদযাপন - ২০২৫" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-green-700 text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৫</span>
+                                <h3 class="text-white font-bold text-sm">মহান বিজয় দিবস উদযাপন</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2025" data-event="pre-test" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="প্রি-টেস্ট পরীক্ষা - ২০২৫" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-[#1a237e] text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৫</span>
+                                <h3 class="text-white font-bold text-sm">এইচএসসি প্রি-টেস্ট পরীক্ষা</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2024" data-event="poyhela-boishakh" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1614935151651-0bea6508db6b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="পহেলা বৈশাখ - ২০২৪" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৪</span>
+                                <h3 class="text-white font-bold text-sm">মঙ্গল শোভাযাত্রা ও বৈশাখী মেলা</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2024" data-event="semester" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="সেমিস্টার পরীক্ষা - ২০২৪" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-[#1a237e] text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৪</span>
+                                <h3 class="text-white font-bold text-sm">১ম সেমিস্টার পরীক্ষা ও প্র্যাকটিক্যাল</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2024" data-event="tour" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1530026405186-ed1ea0ac7a63?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="শর্ট ট্যুর - ২০২৪" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-amber-600 text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৪</span>
+                                <h3 class="text-white font-bold text-sm">শিক্ষার্থীদের আনন্দময় শর্ট ট্যুর</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2023" data-event="independence" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="স্বাধীনতা দিবস - ২০২৩" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-green-700 text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২৩</span>
+                                <h3 class="text-white font-bold text-sm">স্বাধীনতা দিবস উদযাপন</h3>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item group relative rounded-xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer bg-gray-100" data-year="2022" data-event="others" onclick="openLightbox(this)">
+                            <div class="aspect-[4/3] w-full">
+                                <img src="https://images.unsplash.com/photo-1511629091441-ee46146481b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="পুরস্কার বিতরণী - ২০২২" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                                <span class="bg-gray-600 text-white text-[10px] font-bold px-2 py-1 rounded mb-1 w-max">২০২২</span>
+                                <h3 class="text-white font-bold text-sm">বার্ষিক পুরস্কার বিতরণী</h3>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div id="emptyState" class="hidden text-center py-20 bg-slate-50 rounded-2xl border border-dashed border-gray-300 mt-6">
+                        <i class="fa-regular fa-folder-open text-6xl text-gray-300 mb-4"></i>
+                        <h3 class="text-xl font-bold text-slate-500 mb-2">কোনো ছবি পাওয়া যায়নি!</h3>
+                        <p class="text-slate-400 text-sm">আপনার সিলেক্ট করা সাল এবং ইভেন্টের কোনো ছবি এই মুহূর্তে গ্যালারিতে নেই। অন্য কোনো সাল বা ইভেন্ট নির্বাচন করে দেখুন।</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="lightboxOverlay" class="lightbox-overlay fixed inset-0 bg-black/95 z-[9999] flex flex-col justify-center items-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 lg:top-8 lg:right-10 text-white hover:text-brand-red transition-colors text-4xl w-12 h-12 flex items-center justify-center bg-white/10 hover:bg-white rounded-full focus:outline-none">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        
+        <div class="relative max-w-6xl w-full h-[85vh] flex flex-col items-center justify-center">
+            <img id="lightboxImage" src="" alt="Full Screen Image" class="max-w-full max-h-full object-contain shadow-2xl rounded-lg">
+            
+            <div class="mt-4 text-center">
+                <span id="lightboxBadge" class="bg-brand-red text-white text-xs font-bold px-3 py-1 rounded-full mb-2 inline-block"></span>
+                <h3 id="lightboxCaption" class="text-white text-xl md:text-2xl font-bengali font-bold tracking-wide"></h3>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="premium-footer">
+        <div class="footer-container">
+            <div class="footer-col footer-info">
+                <h3 class="footer-title">Mirpur Science College</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i> 
+                        <span>House-16, Road-06, Block-A, Section-10,<br>Mirpur, Dhaka-1216</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i> 
+                        <span>msciencecollege@gmail.com</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i> 
+                        <span>02 58054280-2, 01810 031720-2</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-links">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-angle-right"></i> Admission Info</a></li>
+                    <li><a href="#"><i class="fa-solid fa-angle-right"></i> Academic Result</a></li>
+                    <li><a href="#"><i class="fa-solid fa-angle-right"></i> Notice Board</a></li>
+                    <li><a href="#"><i class="fa-solid fa-angle-right"></i> Events & Programs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-socials">
+                <h3 class="footer-title">Connect With Us</h3>
+                <a href="#" class="playstore-btn">
+                    <i class="fa-brands fa-google-play"></i>
+                    <div class="playstore-text">
+                        <span>GET IT ON</span>
+                        <strong>Google Play</strong>
+                    </div>
+                </a>
+                <div class="social-icons">
+                    <a href="#" class="social-icon youtube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2026 Mirpur Science College. All Rights Reserved. | © AgunTek</p>
+        </div>
+    </footer>
+    <script>
+        // --- Mobile Menu ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileBtn = document.getElementById('mobileMenuBtn');
+            const navLinks = document.getElementById('navLinks');
+            const dropdownLinks = document.querySelectorAll('.has-dropdown > a');
+
+            if(mobileBtn) {
+                mobileBtn.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                });
+            }
+
+            dropdownLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 992) {
+                        e.preventDefault(); 
+                        const parentLi = this.parentElement;
+                        document.querySelectorAll('.has-dropdown').forEach(item => {
+                            if (item !== parentLi) item.classList.remove('active-dropdown');
+                        });
+                        parentLi.classList.toggle('active-dropdown');
+                    }
+                });
+            });
+        });
+
+        // --- Dual Filter Logic ---
+        let activeYear = 'all';
+        let activeEvent = 'all';
+
+        const yearBtns = document.querySelectorAll('.year-btn');
+        const eventBtns = document.querySelectorAll('.event-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const emptyState = document.getElementById('emptyState');
+        const imageCountEl = document.getElementById('imageCount');
+        
+        const activeYearText = document.getElementById('activeYearText');
+        const activeEventText = document.getElementById('activeEventText');
+
+        // Function to update the gallery visibility based on selected filters
+        function filterGallery() {
+            let visibleCount = 0;
+
+            galleryItems.forEach(item => {
+                const itemYear = item.getAttribute('data-year');
+                const itemEvent = item.getAttribute('data-event');
+
+                const yearMatch = (activeYear === 'all') || (itemYear === activeYear);
+                const eventMatch = (activeEvent === 'all') || (itemEvent === activeEvent);
+
+                if (yearMatch && eventMatch) {
+                    item.classList.remove('hide-item');
+                    visibleCount++;
+                } else {
+                    item.classList.add('hide-item');
+                }
+            });
+
+            // Update Image Count text
+            imageCountEl.textContent = visibleCount;
+
+            // Show empty state if no images found
+            if (visibleCount === 0) {
+                emptyState.classList.remove('hidden');
+            } else {
+                emptyState.classList.add('hidden');
+            }
+        }
+
+        // Year Button Clicks
+        yearBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active classes
+                yearBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-[#1a237e]', 'text-white', 'border-[#1a237e]');
+                    b.classList.add('bg-sidebar-bg', 'text-slate-700', 'border-gray-200');
+                });
+                btn.classList.add('active', 'bg-[#1a237e]', 'text-white', 'border-[#1a237e]');
+                btn.classList.remove('bg-sidebar-bg', 'text-slate-700', 'border-gray-200');
+
+                activeYear = btn.getAttribute('data-year');
+                activeYearText.textContent = btn.textContent; // Update indicator text
+                
+                filterGallery();
+            });
+        });
+
+        // Event Button Clicks
+        eventBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active classes
+                eventBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-[#1a237e]', 'text-white', 'border-[#1a237e]');
+                    b.classList.add('bg-sidebar-bg', 'text-slate-700', 'border-gray-200');
+                });
+                btn.classList.add('active', 'bg-[#1a237e]', 'text-white', 'border-[#1a237e]');
+                btn.classList.remove('bg-sidebar-bg', 'text-slate-700', 'border-gray-200');
+
+                activeEvent = btn.getAttribute('data-event');
+                activeEventText.textContent = btn.textContent; // Update indicator text
+                
+                filterGallery();
+            });
+        });
+
+        // Initial Call to set the image count on page load
+        filterGallery();
+
+
+        // --- Lightbox Viewer Logic ---
+        const lightbox = document.getElementById('lightboxOverlay');
+        const lightboxImg = document.getElementById('lightboxImage');
+        const lightboxCap = document.getElementById('lightboxCaption');
+        const lightboxBadge = document.getElementById('lightboxBadge');
+
+        function openLightbox(element) {
+            const imgEl = element.querySelector('img');
+            const capEl = element.querySelector('h3');
+            const badgeEl = element.querySelector('span'); // The year badge inside the card
+
+            if (imgEl && capEl) {
+                lightboxImg.src = imgEl.src;
+                lightboxCap.textContent = capEl.textContent;
+                if(badgeEl) lightboxBadge.textContent = badgeEl.textContent;
+                
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden'; // stop background scrolling
+            }
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto'; // restore scroll
+            setTimeout(() => {
+                lightboxImg.src = "";
+                lightboxCap.textContent = "";
+                lightboxBadge.textContent = "";
+            }, 300);
+        }
+
+        // Close on ESC key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === "Escape" && lightbox.classList.contains('active')) {
+                closeLightbox();
+            }
+        });
+
+        // Close on clicking outside the image
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+    </script>
+</body>
+</html>

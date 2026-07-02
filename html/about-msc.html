@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমাদের সম্পর্কে | Mirpur Science College</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External CSS File Link (আপনার style.css ফাইলটি এখানে লিংক করা হয়েছে) -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-red': '#A00000',
+                        'brand-blue': '#0047AB',
+                        'nav-bg': '#1a237e',
+                        'nav-hover': '#ffd700',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        bengali: ['"Noto Sans Bengali"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+
+        // Header এবং Footer আলাদা ফাইল থেকে লোড করার ফাংশন
+        async function loadComponent(id, file) {
+            try {
+                const response = await fetch(file);
+                if (response.ok) {
+                    const content = await response.text();
+                    document.getElementById(id).innerHTML = content;
+                } else {
+                    console.error("ফাইল লোড করা যায়নি:", file);
+                }
+            } catch (error) {
+                console.error("এরর:", error);
+            }
+        }
+
+    </script>
+</head>
+<body class="font-poppins bg-gray-50 text-slate-800 antialiased">
+
+<!------------------------------- header design start ---------------------------------->
+<header class="top-header-updated">
+    <div class="header-main-row">
+        <div class="header-meta text-left">
+            <span><strong>EIIN:</strong> 138960</span>
+            <span><strong>College Code:</strong> 1254</span>
+        </div>
+        <div class="header-logo-center">
+            <a href="../index.html">
+                <img src="../images/logo.png" alt="Mirpur Science College Logo" class="main-logo-img">
+            </a>
+        </div>
+        <div class="header-meta text-right">
+            <span><strong>Hotline:</strong> 01810-031727</span>
+            <span><strong>Email:</strong> msciencecollege@gmail.com</span>
+        </div>
+    </div>
+    <div class="header-address-row">
+        <span><strong>Address:</strong> House#16, Road#06, Block#A, Section#10, (Mirpur Banarasi Polli), Mirpur, Dhaka, 1216</span>
+    </div>
+</header>
+    
+    <nav class="main-nav">
+    <div class="nav-container">
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">HOME</a></li>
+            <li class="has-dropdown">
+                <a href="#">ABOUT US <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="about-msc.html">History</a></li>
+                    <li><a href="../html/principal-message.html">Principal's Message</a></li>
+                    <li><a href="../html/committee.html">Managing Committee</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ACADEMICS <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/syllabus.html">Syllabus & Curriculum</a></li>
+                    <li><a href="../html/calendar.html">Academic Calendar</a></li>
+                    <li><a href="../html/class-routine.html">Class Routine</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ADMISSION <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/admission-rules.html">Admission Rules</a></li>
+                    <li><a href="../html/online-application.html">Online Application Form</a></li>
+                    <li><a href="../html/fee-stracture.html">Fees Structure</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">RESULTS<i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/HSC.html">HSC 2022-25</a></li>
+                    <li><a href="../html/admission-results.html">Admission Results</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">FACILITIES <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/library.html">Library</a></li>
+                    <li><a href="../html/labs.html">Science & Computer Labs</a></li>
+                    <li><a href="../html/hostel.html">Hostel/Accommodation</a></li>
+                </ul>
+            </li>
+            <li><a href="../html/gallery.html">GALLERY</a></li>
+            <li><a href="../html/contacts.html">CONTACT US</a></li>
+        </ul>
+    </div>
+</nav>
+    <!------------------------------- header design end ---------------------------------->
+
+    <!-- Hero Section -->
+    <section class="relative bg-slate-900 h-[250px] flex items-center justify-center text-center shadow-inner">
+        <div class="relative z-10 text-white font-bengali px-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-wide">আমাদের সম্পর্কে</h1>
+            <div class="text-sm font-poppins flex items-center justify-center gap-2 bg-white/10 px-4 py-1.5 rounded-full backdrop-blur-sm w-max mx-auto">
+                <a href="index.html" class="text-nav-hover hover:text-white transition-colors">Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-200">About MSC</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="py-20 bg-white font-bengali">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Image/Logo Side -->
+                <div class="p-8 bg-gray-50 rounded-[2.5rem] border border-gray-100 text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="../images/logo_st.png" alt="Mirpur Science College Logo" class="max-w-xs mx-auto transition-transform duration-500 hover:scale-110">
+                </div>
+                
+                <!-- Text Content Side -->
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6 leading-tight">
+                        যেখানে বিজ্ঞান শুধু পড়া হয় না, <span class="text-brand-red">জয় করা হয়!</span>
+                    </h2>
+                    
+                    <div class="border-l-4 border-brand-red pl-5 mb-8 bg-red-50 py-3 pr-3 rounded-r-lg">
+                        <p class="text-lg font-semibold text-gray-800">
+                            শিক্ষা নিয়ে দীর্ঘ ২০ বছরের অভিজ্ঞতার নির্যাস থেকে জন্ম নিয়েছে মিরপুর সাইন্স কলেজ।
+                        </p>
+                    </div>
+                    
+                    <p class="text-gray-600 text-lg leading-relaxed text-justify mb-8">
+                        আমাদের লক্ষ্য এইচএসসি সিলেবাসের পাশাপাশি মেডিকেল, ইঞ্জিনিয়ারিং ও পাবলিক বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার বুনিয়াদ প্রথম দিন থেকেই তৈরি করা। মুখস্থ বিদ্যার বদলে বিজ্ঞানের প্রতিটি জটিল থিওরিকে বাস্তব জীবনের উদাহরণের মাধ্যমে সহজ করে তোলাই আমাদের বিশেষত্ব।
+                    </p>
+                    
+                    <!-- Hash Tags / Highlights -->
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-blue-50 text-brand-blue border border-blue-100 px-5 py-2 rounded-full font-semibold text-sm shadow-sm">#প্রাইভেটমুক্ত_শিক্ষাঙ্গন</span>
+                        <span class="bg-blue-50 text-brand-blue border border-blue-100 px-5 py-2 rounded-full font-semibold text-sm shadow-sm">#ইন্টিগ্রেটেড_লার্নিং</span>
+                        <span class="bg-blue-50 text-brand-blue border border-blue-100 px-5 py-2 rounded-full font-semibold text-sm shadow-sm">#সফলতার_পাথওয়ে</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="relative py-24 bg-gradient-to-br from-blue-50 via-white to-blue-100 font-bengali overflow-hidden">
+    
+    <div class="absolute inset-0 z-0 pointer-events-none opacity-40">
+        <div class="absolute -top-10 -left-10 w-48 h-48 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl"></div>
+        <div class="absolute top-20 right-10 w-56 h-56 bg-red-100 rounded-full mix-blend-multiply filter blur-3xl"></div>
+    </div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+        
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white shadow-xl shadow-blue-100 mb-8 text-[#A00000] text-3xl transform transition-transform hover:scale-110 duration-300">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <h2 class="text-3xl md:text-5xl font-bold text-slate-800 mb-6 leading-snug md:leading-tight">
+            শুধু জিপিএ-৫ নয়, আমাদের লক্ষ্য দেশের শীর্ষ বিশ্ববিদ্যালয়ে <span class="text-[#A00000] relative inline-block">আপনার আসনটি নিশ্চিত করা!<svg class="absolute w-full h-3 -bottom-1 left-0 text-[#A00000]/20" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 5 Q 50 10 100 5" stroke="currentColor" stroke-width="4" fill="transparent"/></svg></span>
+        </h2>
+
+        <p class="text-lg md:text-xl text-slate-600 mb-10 max-w-3xl mx-auto leading-relaxed">
+            আপনার অদম্য মেধা আর আমাদের সঠিক দিকনির্দেশনা— এই দুইয়ের সমন্বয়েই রচিত হবে আপনার স্বপ্নের ভবিষ্যৎ। আজই যুক্ত হোন মিরপুর সাইন্স কলেজের সফলতার যাত্রায়।
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-5">
+            <a href="tel:01810031727" class="group relative inline-flex items-center gap-3 bg-[#1a237e] text-white px-8 py-4 rounded-full font-semibold text-lg shadow-lg shadow-blue-900/30 hover:bg-[#A00000] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden w-full sm:w-auto justify-center">
+                <span class="absolute w-0 h-0 transition-all duration-500 ease-out bg-white rounded-full group-hover:w-56 group-hover:h-56 opacity-10"></span>
+                <i class="fa-solid fa-phone-volume group-hover:animate-[wiggle_1s_ease-in-out_infinite]"></i> সরাসরি কথা বলুন
+            </a>
+            
+            <a href="#" class="inline-flex items-center gap-2 bg-white text-[#1a237e] border border-[#1a237e]/20 px-8 py-4 rounded-full font-semibold text-lg shadow-sm hover:shadow-md hover:border-[#1a237e] hover:text-[#A00000] transition-all duration-300 w-full sm:w-auto justify-center">
+                <i class="fa-solid fa-circle-info"></i> ভর্তি বিষয়ক তথ্য
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!--------------------------------- footer design start -------------------------------->
+
+<footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-col footer-info">
+            <h3 class="footer-title">Mirpur Science College</h3>
+            <ul class="footer-contact">
+                <li>
+                    <i class="fa-solid fa-location-dot"></i> 
+                    <span>House-16, Road-06, Block-A, Section-10,<br>Mirpur, Dhaka-1216</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope"></i> 
+                    <span>msciencecollege@gmail.com</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i> 
+                    <span>02 58054280-2, 01810 031720-2</span>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-links">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Admission Info</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Academic Result</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Notice Board</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Events & Programs</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-socials">
+            <h3 class="footer-title">Connect With Us</h3>
+            <a href="#" class="playstore-btn">
+                <i class="fa-brands fa-google-play"></i>
+                <div class="playstore-text">
+                    <span>GET IT ON</span>
+                    <strong>Google Play</strong>
+                </div>
+            </a>
+            <div class="social-icons">
+                <a href="#" class="social-icon youtube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon twitter"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Mirpur Science College. All Rights Reserved. | © AgunTek</p>
+    </div>
+</footer>
+
+<!--------------------------------- footer design end -------------------------------->
+
+</body>
+</html>

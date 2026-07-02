@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ভর্তি পরীক্ষার ফলাফল ও সাফল্য | Mirpur Science College</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-red': '#A00000',
+                        'brand-blue': '#0047AB',
+                        'nav-bg': '#1a237e',
+                        'nav-hover': '#ffd700',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        bengali: ['"Noto Sans Bengali"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom styles for filtering tabs */
+        .result-tab-btn {
+            transition: all 0.3s ease;
+        }
+        .result-tab-btn.active {
+            background-color: #1a237e;
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(26, 35, 126, 0.3);
+            border-color: #1a237e;
+        }
+        .result-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        .result-content.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="font-poppins bg-[#f8fafc] text-slate-800 antialiased selection:bg-brand-red selection:text-white">
+
+   <!------------------------------- header design start ---------------------------------->
+<header class="top-header-updated">
+    <div class="header-main-row">
+        <div class="header-meta text-left">
+            <span><strong>EIIN:</strong> 138960</span>
+            <span><strong>College Code:</strong> 1254</span>
+        </div>
+        <div class="header-logo-center">
+            <a href="../index.html">
+                <img src="../images/logo.png" alt="Mirpur Science College Logo" class="main-logo-img">
+            </a>
+        </div>
+        <div class="header-meta text-right">
+            <span><strong>Hotline:</strong> 01810-031727</span>
+            <span><strong>Email:</strong> msciencecollege@gmail.com</span>
+        </div>
+    </div>
+    <div class="header-address-row">
+        <span><strong>Address:</strong> House#16, Road#06, Block#A, Section#10, (Mirpur Banarasi Polli), Mirpur, Dhaka, 1216</span>
+    </div>
+</header>
+    
+    <nav class="main-nav">
+    <div class="nav-container">
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">HOME</a></li>
+            <li class="has-dropdown">
+                <a href="#">ABOUT US <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/about-msc.html">History</a></li>
+                    <li><a href="../html/principal-message.html">Principal's Message</a></li>
+                    <li><a href="../html/committee.html">Managing Committee</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ACADEMICS <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/syllabus.html">Syllabus & Curriculum</a></li>
+                    <li><a href="../html/calendar.html">Academic Calendar</a></li>
+                    <li><a href="../html/class-routine.html">Class Routine</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">ADMISSION <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/admission-rules.html">Admission Rules</a></li>
+                    <li><a href="../html/online-application.html">Online Application Form</a></li>
+                    <li><a href="../html/fee-stracture.html">Fees Structure</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">RESULTS<i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/HSC.html">HSC 2022-25</a></li>
+                    <li><a href="admission-results.html">Admission Results</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#">FACILITIES <i class="fa-solid fa-angle-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="../html/library.html">Library</a></li>
+                    <li><a href="../html/labs.html">Science & Computer Labs</a></li>
+                    <li><a href="../html/hostel.html">Hostel/Accommodation</a></li>
+                </ul>
+            </li>
+            <li><a href="../html/gallery.html">GALLERY</a></li>
+            <li><a href="../html/contacts.html">CONTACT US</a></li>
+        </ul>
+    </div>
+</nav>
+    <!------------------------------- header design end ---------------------------------->
+
+    <section class="relative bg-slate-900 h-[280px] flex items-center justify-center text-center shadow-inner overflow-hidden">
+        <div class="absolute inset-0 bg-blue-900/20 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] opacity-50"></div>
+        
+        <div class="relative z-10 text-white font-bengali px-4 mt-8">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-wide drop-shadow-lg">ভর্তি পরীক্ষার ফলাফল ও সাফল্য</h1>
+            <p class="text-blue-100 text-lg mb-6 max-w-2xl mx-auto">২০২২-২০২৫ সাল পর্যন্ত মেডিকেল, বুয়েট, ঢাকা বিশ্ববিদ্যালয়সহ স্বনামধন্য প্রতিষ্ঠানে আমাদের শিক্ষার্থীদের অভাবনীয় সাফল্য।</p>
+            <div class="text-sm font-poppins flex items-center justify-center gap-2 bg-black/40 px-5 py-2 rounded-full backdrop-blur-md w-max mx-auto border border-white/10">
+                <a href="../index.html" class="text-nav-hover hover:text-white transition-colors"><i class="fa-solid fa-house mr-1"></i> Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-300">Admission</span>
+                <span class="text-gray-400">/</span>
+                <span class="text-white font-medium">Admission Results</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-20 font-bengali relative bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="bg-gradient-to-r from-green-50 to-emerald-50 border-2 border-green-500 p-8 rounded-2xl mb-12 text-center shadow-sm relative overflow-hidden">
+                <div class="absolute -top-10 -left-10 text-green-200 opacity-50 text-9xl"><i class="fa-solid fa-award"></i></div>
+                <div class="absolute -bottom-10 -right-10 text-green-200 opacity-50 text-9xl"><i class="fa-solid fa-trophy"></i></div>
+                
+                <h2 class="text-2xl md:text-4xl font-bold text-green-800 mb-3 relative z-10">প্রাঞ্জল অভিনন্দন!</h2>
+                <p class="text-lg md:text-xl text-green-700 font-medium max-w-4xl mx-auto relative z-10">
+                    মেধা তালিকায় স্থান পাওয়ায় মিরপুর সাইন্স কলেজের পক্ষ থেকে সকল উত্তীর্ণ শিক্ষার্থী এবং তাদের সম্মানিত অভিভাবকদের জানাই আন্তরিক শুভেচ্ছা ও অভিনন্দন।
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+                <div class="bg-[#1a237e] text-white p-6 rounded-xl text-center shadow-lg hover:-translate-y-1 transition-transform">
+                    <div class="text-3xl font-bold mb-1">০২ জন</div>
+                    <div class="text-sm text-blue-200 font-medium">বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় (BUET)</div>
+                </div>
+                <div class="bg-[#A00000] text-white p-6 rounded-xl text-center shadow-lg hover:-translate-y-1 transition-transform">
+                    <div class="text-3xl font-bold mb-1">০৯+ জন</div>
+                    <div class="text-sm text-red-200 font-medium">সরকারি মেডিকেল কলেজ</div>
+                </div>
+                <div class="bg-amber-600 text-white p-6 rounded-xl text-center shadow-lg hover:-translate-y-1 transition-transform">
+                    <div class="text-3xl font-bold mb-1">১৫ জন</div>
+                    <div class="text-sm text-amber-200 font-medium">ঢাকা বিশ্ববিদ্যালয় (DU)</div>
+                </div>
+                <div class="bg-teal-700 text-white p-6 rounded-xl text-center shadow-lg hover:-translate-y-1 transition-transform">
+                    <div class="text-3xl font-bold mb-1">৬১+ জন</div>
+                    <div class="text-sm text-teal-200 font-medium">অন্যান্য পাবলিক ও প্রকৌশল বিশ্ববিদ্যালয়</div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mb-12 border-b-2 border-gray-100 pb-6">
+                <button class="result-tab-btn active px-6 py-2.5 rounded-full font-bold text-slate-600 border border-gray-300 hover:bg-gray-50" data-target="tab-all">সকল সাফল্য</button>
+                <button class="result-tab-btn px-6 py-2.5 rounded-full font-bold text-slate-600 border border-gray-300 hover:bg-gray-50" data-target="tab-buet">বুয়েট (BUET)</button>
+                <button class="result-tab-btn px-6 py-2.5 rounded-full font-bold text-slate-600 border border-gray-300 hover:bg-gray-50" data-target="tab-medical">মেডিকেল কলেজ</button>
+                <button class="result-tab-btn px-6 py-2.5 rounded-full font-bold text-slate-600 border border-gray-300 hover:bg-gray-50" data-target="tab-du">ঢাকা বিশ্ববিদ্যালয়</button>
+                <button class="result-tab-btn px-6 py-2.5 rounded-full font-bold text-slate-600 border border-gray-300 hover:bg-gray-50" data-target="tab-engineering">প্রকৌশল (RUET/KUET/CUET)</button>
+                <button class="result-tab-btn px-6 py-2.5 rounded-full font-bold text-slate-600 border border-gray-300 hover:bg-gray-50" data-target="tab-public">অন্যান্য পাবলিক বিশ্ববিদ্যালয়</button>
+            </div>
+
+            <div id="tab-all" class="result-content active">
+                
+                <div class="text-center mb-8 mt-4">
+                    <h3 class="text-2xl font-bold text-[#1a237e] inline-block border-b-4 border-brand-red pb-1">বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় (BUET)</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12 justify-center">
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-blue-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Anowarul+Azim&background=1a237e&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.15rem] text-slate-800 mb-2">মোঃ আনোয়ারুল আজিম</h4>
+                            <span class="inline-block bg-[#1a237e] text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide">BUET</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-blue-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Amena+Khatun&background=1a237e&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.15rem] text-slate-800 mb-2">আমেনা খাতুন তারিন</h4>
+                            <span class="inline-block bg-[#1a237e] text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide">BUET</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mb-8 mt-4">
+                    <h3 class="text-2xl font-bold text-green-700 inline-block border-b-4 border-green-500 pb-1">সরকারি মেডিকেল কলেজ</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Tasmiya+Afrin&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">তাসমিয়া আফরিন ইয়ামী</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">দিনাজপুর মেডিকেল কলেজ</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Asma+Tafisa&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">আসমা তাফিসা</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">শহীদ সোহরাওয়ার্দী মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Sumaiya+Mim&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">সুমাইয়া মিম</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">মুগদা মেডিকেল কলেজ</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Mishkat+Shornika&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মিশকাত স্বরনিকা মীম</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">নোয়াখালী মেডিকেল কলেজ</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Shamsunnahar&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">শামসুন্নাহার</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">সিলেট ওসমানী মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Meherun+Nesa&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মেহেরুন নেছা আঁচল</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ময়মনসিংহ মেডিকেল কলেজ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mb-8 mt-4">
+                    <h3 class="text-2xl font-bold text-[#A00000] inline-block border-b-4 border-yellow-500 pb-1">ঢাকা বিশ্ববিদ্যালয় (DU)</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Masfiqur+Rahman&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মোঃ মাসফিকুর রহমান</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(A-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Shorna+Alom&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">স্বর্ণা আলম</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(A-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Rafin+Ahmed&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">রাফিন আহম্মেদ</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(প্রযুক্তি ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Sukanto+Bhowmik&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">সুকান্ত ভৌমিক</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(প্রযুক্তি ইউনিট)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-10">
+                    <button class="bg-gray-100 hover:bg-gray-200 text-slate-700 font-bold py-3 px-8 rounded-full transition-colors" onclick="document.querySelector('[data-target=\'tab-public\']').click()">আরও সাফল্যের তালিকা দেখুন <i class="fa-solid fa-arrow-right ml-2"></i></button>
+                </div>
+            </div>
+
+            <div id="tab-buet" class="result-content">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-bold text-[#1a237e] inline-block border-b-4 border-brand-red pb-1">বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় (BUET)</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-center">
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-blue-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Anowarul+Azim&background=1a237e&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.15rem] text-slate-800 mb-2">মোঃ আনোয়ারুল আজিম</h4>
+                            <span class="inline-block bg-[#1a237e] text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide">BUET</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-blue-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Amena+Khatun&background=1a237e&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.15rem] text-slate-800 mb-2">আমেনা খাতুন তারিন</h4>
+                            <span class="inline-block bg-[#1a237e] text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide">BUET</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-medical" class="result-content">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-bold text-green-700 inline-block border-b-4 border-green-500 pb-1">সরকারি মেডিকেল কলেজ</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Tasmiya+Afrin&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">তাসমিয়া আফরিন ইয়ামী</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">দিনাজপুর মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Asma+Tafisa&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">আসমা তাফিসা</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">শহীদ সোহরাওয়ার্দী মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Sumaiya+Mim&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">সুমাইয়া মিম</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">মুগদা মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Mishkat+Shornika&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মিশকাত স্বরনিকা মীম</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">নোয়াখালী মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Mahjabin+Mohua&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মাহজাবিন মহুয়া</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">টাঙ্গাইল মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Tania+Yeasmin&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">তানিয়া ইয়াসমিন তাসলিমা</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">দিনাজপুর মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Shamsunnahar&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">শামসুন্নাহার</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">সিলেট ওসমানী মেডিকেল</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-green-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Afsana+Afroz&background=047857&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">আফসানা আফরোজ মিম</h4>
+                            <span class="inline-block bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">সিলেট ওসমানী (ডেন্টাল)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-du" class="result-content">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-bold text-[#A00000] inline-block border-b-4 border-yellow-500 pb-1">ঢাকা বিশ্ববিদ্যালয় (DU)</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Masfiqur+Rahman&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মোঃ মাসফিকুর রহমান</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(A-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Shorna+Alom&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">স্বর্ণা আলম</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(A-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Samira+Ashrafi&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">সামিরা আশরাফি</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(D-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Jannatul+Mawa&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">জান্নাতুল মাওয়া হাসনা</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(A-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Imamul+Haque&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">ইমামুল হক সাদ</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(B-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Rabiul+Tahsin&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">রবিউল তাহসিন (মিথিল)</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(A-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Tamanna+Mostafa&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">তামান্না মোস্তফা</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(B-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-red-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Shaon+Ali&background=A00000&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মোঃ শাওন আলী</h4>
+                            <span class="inline-block bg-red-50 text-red-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">ঢাকা বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(প্রযুক্তি ইউনিট)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-engineering" class="result-content">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-bold text-teal-700 inline-block border-b-4 border-teal-500 pb-1">প্রকৌশল বিশ্ববিদ্যালয় (RUET, KUET, BUTEX, MIST)</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-teal-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Maksud+Ripon&background=0f766e&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মাকসুদ রিপন</h4>
+                            <span class="inline-block bg-teal-50 text-teal-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">RUET</span>
+                            <p class="text-xs text-slate-500">রাজশাহী প্রকৌশল বিশ্ববিদ্যালয়</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-teal-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Utsha+Habiba&background=0f766e&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">উৎস হাবিবা পরশী</h4>
+                            <span class="inline-block bg-teal-50 text-teal-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">KUET</span>
+                            <p class="text-xs text-slate-500">খুলনা প্রকৌশল বিশ্ববিদ্যালয়</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-teal-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Safiul+Zaman&background=0f766e&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মোঃ শফিউল-উল-জামান বিজয়</h4>
+                            <span class="inline-block bg-teal-50 text-teal-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">BUTEX</span>
+                            <p class="text-xs text-slate-500">বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয়</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-teal-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Naim+Haque&background=0f766e&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">মোঃ নাঈম হক</h4>
+                            <span class="inline-block bg-teal-50 text-teal-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">MIST</span>
+                            <p class="text-xs text-slate-500">মিলিটারি ইনস্টিটিউট অব সায়েন্স</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-public" class="result-content">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-bold text-amber-700 inline-block border-b-4 border-amber-500 pb-1">অন্যান্য পাবলিক বিশ্ববিদ্যালয়</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-amber-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Jerin+Akter&background=d97706&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">জেরিন আক্তার</h4>
+                            <span class="inline-block bg-amber-50 text-amber-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">রাজশাহী বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(C-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-amber-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Sadia+Asif+Jui&background=d97706&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">সাদিয়া আসিফ জুই</h4>
+                            <span class="inline-block bg-amber-50 text-amber-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">চট্টগ্রাম বিশ্ববিদ্যালয়</span>
+                            <p class="text-xs text-slate-500">(C-ইউনিট)</p>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-amber-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Sadia+Wasi+Rupi&background=d97706&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">সাদিয়া ওয়াসি রূপি</h4>
+                            <span class="inline-block bg-amber-50 text-amber-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">কৃষি বিশ্ববিদ্যালয় (GST)</span>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-center group">
+                        <div class="h-28 bg-gradient-to-b from-amber-100 to-white relative flex justify-center items-end pb-3 border-b border-gray-100">
+                            <img src="https://ui-avatars.com/api/?name=Kazi+Md+Imadin&background=d97706&color=fff&size=150" alt="Student" class="w-24 h-24 rounded-full border-4 border-white shadow-sm object-cover relative z-10 group-hover:scale-105 transition-transform">
+                        </div>
+                        <div class="p-5 pt-2">
+                            <h4 class="font-bold text-[1.1rem] text-slate-800 mb-1">কাজী মো: ইমাদিন</h4>
+                            <span class="inline-block bg-amber-50 text-amber-700 px-3 py-1 rounded-full text-xs font-semibold mb-1">জগন্নাথ বিশ্ববিদ্যালয়</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-[#1a237e] text-white p-8 md:p-12 rounded-3xl text-center relative overflow-hidden shadow-xl">
+                <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+                <h2 class="text-2xl md:text-4xl font-bold mb-4 relative z-10">আপনিও হতে পারেন আমাদের পরবর্তী সফল মুখ!</h2>
+                <p class="text-blue-200 text-lg md:text-xl mb-8 max-w-2xl mx-auto relative z-10">সঠিক দিকনির্দেশনা আর নিরলস প্রচেষ্টা আপনাকেও পৌঁছে দিতে পারে স্বপ্নের ঠিকানায়। আজই ভর্তি হোন মিরপুর সাইন্স কলেজে।</p>
+                <a href="#" class="inline-block bg-[#ffd700] text-[#1a237e] font-bold text-lg px-8 py-3 rounded-full shadow-lg hover:bg-white transition-colors relative z-10">
+                    Admission Form <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabBtns = document.querySelectorAll('.result-tab-btn');
+            const tabContents = document.querySelectorAll('.result-content');
+
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons and contents
+                    tabBtns.forEach(b => b.classList.remove('active', 'bg-[#1a237e]', 'text-white'));
+                    tabContents.forEach(c => c.classList.remove('active'));
+
+                    // Add active class to clicked button
+                    btn.classList.add('active', 'bg-[#1a237e]', 'text-white');
+                    
+                    // Show target content
+                    const targetId = btn.getAttribute('data-target');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+        });
+    </script>
+
+<!--------------------------------- footer design start -------------------------------->
+
+<footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-col footer-info">
+            <h3 class="footer-title">Mirpur Science College</h3>
+            <ul class="footer-contact">
+                <li>
+                    <i class="fa-solid fa-location-dot"></i> 
+                    <span>House-16, Road-06, Block-A, Section-10,<br>Mirpur, Dhaka-1216</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope"></i> 
+                    <span>msciencecollege@gmail.com</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i> 
+                    <span>02 58054280-2, 01810 031720-2</span>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-links">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Admission Info</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Academic Result</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Notice Board</a></li>
+                <li><a href="#"><i class="fa-solid fa-angle-right"></i> Events & Programs</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-col footer-socials">
+            <h3 class="footer-title">Connect With Us</h3>
+            <a href="#" class="playstore-btn">
+                <i class="fa-brands fa-google-play"></i>
+                <div class="playstore-text">
+                    <span>GET IT ON</span>
+                    <strong>Google Play</strong>
+                </div>
+            </a>
+            <div class="social-icons">
+                <a href="#" class="social-icon youtube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon twitter"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Mirpur Science College. All Rights Reserved. | © AgunTek</p>
+    </div>
+</footer>
+
+<!--------------------------------- footer design end -------------------------------->
+
+</body>
+</html>
